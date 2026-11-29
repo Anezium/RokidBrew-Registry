@@ -4491,25 +4491,36 @@
       "name": "SmartCam",
       "category": "Camera",
       "type": "glasses",
-      "version": "2.2.7",
-      "summary": "Record hands-free and combine your clips into one video on Rokid AI Glasses.",
-      "description": "SmartCam records hands-free on Rokid AI Glasses and combines the selected clips into one video. Free mode includes Constant Recording and five-second clips every minute. SmartCam Pro adds MARK, Total Recall, Marked only, more intervals, Chill and Upbeat soundtracks, and 3× export at 30 fps. Activate Pro for your glasses at https://smartcam-pro.pages.dev/. Camera and microphone permissions are required. Recordings stay on the glasses.",
+      "version": "2.2.9",
+      "summary": "Record hands-free or combine a Rokid interval session into one video.",
+      "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
       "phoneRequired": false,
       "artifacts": [
         {
           "target": "glasses",
-          "url": "https://raw.githubusercontent.com/ShaBP/smartcam-rokid-apk/main/SmartCam-Freemium-v2.2.7.apk",
-          "sha256": "9c402a4eda59a71b695bf77f49e3e0d32b417f7c2313598c8f7e1941e918ad57",
-          "sizeBytes": 25022267,
+          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.9/SmartCam-Freemium-v2.2.9.apk",
+          "sha256": "6ea81475f08571cbba3de478fac41d8fabdcb9b49e10a65b15abc5043569731d",
+          "sizeBytes": 29793598,
           "packageName": "com.shabp.rokid.intervalrecorder",
-          "versionCode": 43,
-          "versionName": "2.2.7"
+          "versionCode": 45,
+          "versionName": "2.2.9"
         }
       ],
       "listing": {
-        "descriptionMarkdown": "## About\nSmartCam combines your hands-free recordings into one video on Rokid AI Glasses. Use Constant Recording or capture five seconds every minute for free.\n\n## SmartCam Pro\n- Mark moments as they happen, save just your marks, or use Total Recall to keep roughly the last three minutes in full plus earlier highlights.\n- Choose more recording intervals, add a Chill or Upbeat soundtrack, or export at 3× speed at 30 fps.\n- Activate Pro with the code shown on your glasses at [smartcam-pro.pages.dev](https://smartcam-pro.pages.dev/). The limited-time launch price is a one-time $4.99 USD.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions. Video and audio stay on your glasses."
+        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
       },
       "releases": [
+        {
+          "version": "2.2.9",
+          "date": "2026-11-29",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.9",
+          "notes": "Signed in-place update for existing SmartCam installations.",
+          "changes": [
+            "Combine a Rokid interval session at 1× for free. Pro adds music and 3× export at 30 fps.",
+            "Fade to black at each clip boundary and follow export progress on the glasses.",
+            "Combine & Replace verifies the finished video before removing the originals."
+          ]
+        },
         {
           "version": "2.2.7",
           "date": "2026-11-24",
