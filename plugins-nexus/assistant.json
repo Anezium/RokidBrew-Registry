@@ -7,7 +7,7 @@
   "description": "Ask by voice or through the Nexus phone keyboard using your chosen AI provider. Assistant 1.5.3 fixes the ChatGPT sign-in on phones that stop background apps: an interrupted sign-in is picked back up by reloading the page in your browser, or started over. It also discovers the models every configured provider lists, with a searchable picker and a six-hour cache. Replies through Relay show the exact recipient and text and wait for your Send; separate reading approvals let you ask about captured messages. Requested text reaches your AI provider. Skills require both Nexus hubs 1.7.0 or newer.",
   "author": "Anezium",
   "sourceUrl": "https://github.com/Anezium/Rokid-Nexus",
-  "publishedAt": "2026-11-09T00:31:22Z",
+  "publishedAt": "2026-11-29T20:56:50Z",
   "iconAsset": "assistant-icon.png",
   "nexus": {
     "pluginId": "assistant",
@@ -30,15 +30,20 @@
   },
   "artifact": {
     "target": "phone",
-    "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/assistant-v1.5.3/assistant-phone-release.apk",
-    "sha256": "234621cca01a1fe4ecedf48a5daaa980664972a93fee2acddc344894f84bf7bc",
+    "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/assistant-v1.5.4/assistant-phone-release.apk",
+    "sha256": "ceec9e2dd820240ad018afea4132e9c0eb9b0f19fec8b7884371bbcc3211d331",
     "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
-    "sizeBytes": 26988505,
+    "sizeBytes": 27004909,
     "packageName": "com.anezium.rokidbus.plugin.assistant",
-    "versionCode": 22,
-    "versionName": "1.5.3"
+    "versionCode": 23,
+    "versionName": "1.5.4"
   },
   "releases": [
+    {
+      "version": "1.5.4",
+      "date": "2026-11-29T20:56:50Z",
+      "notes": "- After a successful ChatGPT sign-in, bring the original Assistant settings\n  back to the foreground so Android does not return to Chrome (#102).\n\n\n### Artifact\n\n- File: `assistant-phone-release.apk`\n- SHA-256: `ceec9e2dd820240ad018afea4132e9c0eb9b0f19fec8b7884371bbcc3211d331`"
+    },
     {
       "version": "1.5.3",
       "date": "2026-11-09T00:31:22Z",
