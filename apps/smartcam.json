@@ -11,25 +11,45 @@
   "name": "SmartCam",
   "category": "Camera",
   "type": "glasses",
-  "version": "2.2.9",
+  "version": "2.2.11",
   "summary": "Record hands-free or combine a Rokid interval session into one video.",
-  "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
+  "description": "SmartCam runs on Rokid AI Glasses. Combine a native Rokid interval session into one MP4 in the format set in Hi Rokid. Free combines at 1× without added music and also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds a centered 4:3 landscape crop for continuous SmartCam recordings, plus music, 3× export at 30 fps, MARK, Total Recall, and more intervals. Processing stays on the glasses.",
   "phoneRequired": false,
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.9/SmartCam-Freemium-v2.2.9.apk",
-      "sha256": "6ea81475f08571cbba3de478fac41d8fabdcb9b49e10a65b15abc5043569731d",
-      "sizeBytes": 29793598,
+      "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.11/SmartCam-Freemium-v2.2.11.apk",
+      "sha256": "b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d",
+      "sizeBytes": 29797918,
       "packageName": "com.shabp.rokid.intervalrecorder",
-      "versionCode": 45,
-      "versionName": "2.2.9"
+      "versionCode": 47,
+      "versionName": "2.2.11"
     }
   ],
   "listing": {
-    "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
+    "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nExport a centered 4:3 landscape crop from continuous recordings made in SmartCam, add a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam preserves the source aspect ratio set in Hi Rokid, shows export progress and fades between clips. There is no aspect-ratio selector for native interval sessions. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
   },
   "releases": [
+    {
+      "version": "2.2.11",
+      "date": "2026-12-02",
+      "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.11",
+      "notes": "Signed in-place update for existing SmartCam installations.",
+      "changes": [
+        "The aspect-ratio selector now appears only for continuous recordings made in SmartCam. Pro can still choose a centered 4:3 landscape crop for those recordings.",
+        "Combine Interval Clips preserves the native recording aspect ratio set in Hi Rokid, including clips filmed in landscape."
+      ]
+    },
+    {
+      "version": "2.2.10",
+      "date": "2026-12-02",
+      "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.10",
+      "notes": "Signed in-place update for existing SmartCam installations.",
+      "changes": [
+        "Pro can switch from portrait to a centered 4:3 landscape crop below the music controls.",
+        "Free keeps portrait export; Aspect Ratio Pro opens activation."
+      ]
+    },
     {
       "version": "2.2.9",
       "date": "2026-11-29",
