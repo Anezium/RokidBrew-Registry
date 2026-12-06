@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:03:35.250Z",
+  "generatedAt": "2026-12-06T19:39:36.054Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -13,71 +13,6 @@
     "Release APK assets were checked with zipalign -P 16 and arm64 ELF alignment validation."
   ],
   "apps": [
-    {
-      "id": "smartcam",
-      "author": "ShaBP",
-      "sourceUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
-      "name": "SmartCam",
-      "category": "Camera",
-      "type": "glasses",
-      "version": "2.2.11",
-      "summary": "Record hands-free or combine a Rokid interval session into one video.",
-      "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
-      "phoneRequired": false,
-      "artifacts": [
-        {
-          "target": "glasses",
-          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.11/SmartCam-Freemium-v2.2.11.apk",
-          "sha256": "b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d",
-          "sizeBytes": 29797918,
-          "packageName": "com.shabp.rokid.intervalrecorder",
-          "versionCode": 47,
-          "versionName": "2.2.11"
-        }
-      ],
-      "listing": {
-        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
-      },
-      "releases": [
-        {
-          "version": "2.2.11",
-          "date": "2026-12-02T22:48:12Z",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.11",
-          "notes": "### Fixed\n- **Combine Interval Clips** preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.\n- SmartCam Pro still offers centered **4:3 landscape** export for continuous recordings made in SmartCam.\n\nInstall over the existing commercial app without uninstalling. Version code: `47`.\n\nAPK SHA-256: `b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d`.",
-          "changes": [
-            "Combine Interval Clips preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.",
-            "SmartCam Pro still offers centered 4:3 landscape export for continuous recordings made in SmartCam."
-          ]
-        },
-        {
-          "version": "2.2.9",
-          "date": "2026-11-29",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.9",
-          "notes": "Signed in-place update for existing SmartCam installations.",
-          "changes": [
-            "Combine a Rokid interval session at 1× for free. Pro adds music and 3× export at 30 fps.",
-            "Fade to black at each clip boundary and follow export progress on the glasses.",
-            "Combine & Replace verifies the finished video before removing the originals."
-          ]
-        },
-        {
-          "version": "2.2.7",
-          "date": "2026-11-24",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
-          "notes": "SmartCam 2.2.7 is a signed in-place update for existing SmartCam installations.",
-          "changes": [
-            "Joins the selected clips into one MP4 and trims the opening fade on save.",
-            "Adds Chill and Upbeat soundtracks and 3× export at 30 fps with SmartCam Pro.",
-            "Enables commercial Pro checkout on the SmartCam website."
-          ]
-        }
-      ],
-      "iconAsset": "smartcam.png",
-      "publishedAt": "2026-12-02T22:48:12Z",
-      "newUntil": "2026-12-04T22:48:12.000Z",
-      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/smartcam.png",
-      "screenshotAssets": []
-    },
     {
       "id": "rokid-relay",
       "name": "Rokid Relay",
@@ -1581,6 +1516,46 @@
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ek-reader-3.jpg",
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ek-reader-4.jpg",
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ek-reader-5.jpg"
+      ]
+    },
+    {
+      "id": "finger-blade",
+      "name": "Finger Blade",
+      "category": "Games",
+      "type": "glasses",
+      "version": "1.1",
+      "summary": "Fruit-slicing game played with your bare fingertip, tracked by the glasses' camera",
+      "description": "A fruit-slicing game for Rokid Glasses played with your bare hand. The glasses' camera follows your index fingertip, which becomes a blade: swipe through the fruit tossed up from below, avoid the spiked mines. Hand tracking (MediaPipe) and the solid 3D fruit all run on the glasses, with no phone app and no network. The blade has momentum, so it coasts through short tracking dropouts. Needs the camera permission on first launch. Tested on Rokid Glasses with the green display. Open source, MIT.",
+      "author": "ivanling92",
+      "sourceUrl": "https://github.com/ivanling92/rokid-finger-blade",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/ivanling92/rokid-finger-blade/releases/download/v1.1/FingerBlade.apk",
+          "sha256": "27f8f3340c82ee87989bd7ecbb1ba2bc291749d73a124e17eeccd81773523426",
+          "sizeBytes": 23611708,
+          "packageName": "com.ivan.rokidslice",
+          "versionCode": 2,
+          "versionName": "1.1"
+        }
+      ],
+      "releases": [
+        {
+          "version": "1.1",
+          "date": "2026-12-06T00:00:00Z",
+          "sourceReleaseUrl": "https://github.com/ivanling92/rokid-finger-blade/releases/tag/v1.1",
+          "notes": "First public release: fingertip tracking on the glasses, a momentum-based blade, and solid shaded 3D fruit that are cut into real halves."
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## Finger Blade\nA fruit-slicing game played with your bare hand. The glasses' camera follows your index fingertip, which becomes a blade.\n\n- Swipe your fingertip through the fruit to cut it. A slow or resting finger does not cut.\n- Three lives: you lose one when a fruit falls away uncut, or when you cut a spiked mine.\n- Several fruit in one stroke score extra.\n\n**Controls:** tap the temple (or cut the hanging fruit) to start, swipe forward on the temple to line the blade up with your real finger, double tap to exit.\n\n**Camera permission:** the app asks for the camera on first launch. Answer the system prompt from the temple, or grant it over adb with `adb shell pm grant com.ivan.rokidslice android.permission.CAMERA`.\n\nEverything runs on the glasses: MediaPipe hand tracking and the 3D rendering. No phone app, no network."
+      },
+      "screenshotAssets": [
+        "finger-blade.png"
+      ],
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/finger-blade.png"
       ]
     },
     {
@@ -4567,6 +4542,71 @@
       "screenshotUrls": [
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokikoma.png"
       ]
+    },
+    {
+      "id": "smartcam",
+      "author": "ShaBP",
+      "sourceUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
+      "name": "SmartCam",
+      "category": "Camera",
+      "type": "glasses",
+      "version": "2.2.11",
+      "summary": "Record hands-free or combine a Rokid interval session into one video.",
+      "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.11/SmartCam-Freemium-v2.2.11.apk",
+          "sha256": "b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d",
+          "sizeBytes": 29797918,
+          "packageName": "com.shabp.rokid.intervalrecorder",
+          "versionCode": 47,
+          "versionName": "2.2.11"
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
+      },
+      "releases": [
+        {
+          "version": "2.2.11",
+          "date": "2026-12-02T22:48:12Z",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.11",
+          "notes": "### Fixed\n- **Combine Interval Clips** preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.\n- SmartCam Pro still offers centered **4:3 landscape** export for continuous recordings made in SmartCam.\n\nInstall over the existing commercial app without uninstalling. Version code: `47`.\n\nAPK SHA-256: `b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d`.",
+          "changes": [
+            "Combine Interval Clips preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.",
+            "SmartCam Pro still offers centered 4:3 landscape export for continuous recordings made in SmartCam."
+          ]
+        },
+        {
+          "version": "2.2.9",
+          "date": "2026-11-29",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.9",
+          "notes": "Signed in-place update for existing SmartCam installations.",
+          "changes": [
+            "Combine a Rokid interval session at 1× for free. Pro adds music and 3× export at 30 fps.",
+            "Fade to black at each clip boundary and follow export progress on the glasses.",
+            "Combine & Replace verifies the finished video before removing the originals."
+          ]
+        },
+        {
+          "version": "2.2.7",
+          "date": "2026-11-24",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
+          "notes": "SmartCam 2.2.7 is a signed in-place update for existing SmartCam installations.",
+          "changes": [
+            "Joins the selected clips into one MP4 and trims the opening fade on save.",
+            "Adds Chill and Upbeat soundtracks and 3× export at 30 fps with SmartCam Pro.",
+            "Enables commercial Pro checkout on the SmartCam website."
+          ]
+        }
+      ],
+      "iconAsset": "smartcam.png",
+      "publishedAt": "2026-12-02T22:48:12Z",
+      "newUntil": "2026-12-04T22:48:12.000Z",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/smartcam.png",
+      "screenshotAssets": []
     },
     {
       "id": "talk-with-pen",
