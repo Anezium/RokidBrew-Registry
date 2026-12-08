@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:03:35.250Z",
+  "generatedAt": "2026-12-08T16:46:42.511Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -20,25 +20,36 @@
       "name": "SmartCam",
       "category": "Camera",
       "type": "glasses",
-      "version": "2.2.11",
+      "version": "2.2.12",
       "summary": "Record hands-free or combine a Rokid interval session into one video.",
       "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
       "phoneRequired": false,
       "artifacts": [
         {
           "target": "glasses",
-          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.11/SmartCam-Freemium-v2.2.11.apk",
-          "sha256": "b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d",
-          "sizeBytes": 29797918,
+          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.12/SmartCam-Freemium-v2.2.12.apk",
+          "sha256": "c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0",
+          "sizeBytes": 29807954,
           "packageName": "com.shabp.rokid.intervalrecorder",
-          "versionCode": 47,
-          "versionName": "2.2.11"
+          "versionCode": 48,
+          "versionName": "2.2.12"
         }
       ],
       "listing": {
         "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
       },
       "releases": [
+        {
+          "version": "2.2.12",
+          "date": "2026-12-08T07:56:48Z",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.12",
+          "notes": "### What’s new\n- SmartCam requests Rokid’s built-in electronic stabilization for every in-app recording on supported glasses. There’s no stabilization toggle or on-screen EIS label.\n- Plain saves and compatible clip joins skip re-encoding when possible, preserving the original picture and audio. Music, 3× speed, and 4:3 cropping still use the editing path.\n- A successful save returns to the main recording menu, including after combining native Rokid interval clips. Native interval capture settings in Hi Rokid are unchanged.\n\nInstall the signed APK over your existing SmartCam installation using Hi Rokid Toolbox.\n\n**APK SHA-256:** `c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0`",
+          "changes": [
+            "SmartCam requests Rokid’s built-in electronic stabilization for every in-app recording on supported glasses. There’s no stabilization toggle or on-screen EIS label.",
+            "Plain saves and compatible clip joins skip re-encoding when possible, preserving the original picture and audio. Music, 3× speed, and 4:3 cropping still use the editing path.",
+            "A successful save returns to the main recording menu, including after combining native Rokid interval clips. Native interval capture settings in Hi Rokid are unchanged."
+          ]
+        },
         {
           "version": "2.2.11",
           "date": "2026-12-02T22:48:12Z",
@@ -73,8 +84,8 @@
         }
       ],
       "iconAsset": "smartcam.png",
-      "publishedAt": "2026-12-02T22:48:12Z",
-      "newUntil": "2026-12-04T22:48:12.000Z",
+      "publishedAt": "2026-12-08T07:56:48Z",
+      "newUntil": "2026-12-10T07:56:48.000Z",
       "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/smartcam.png",
       "screenshotAssets": []
     },
