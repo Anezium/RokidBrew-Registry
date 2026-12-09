@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:46:42.511Z",
+  "generatedAt": "2026-12-09T19:00:30.297Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -13,6 +13,119 @@
     "Release APK assets were checked with zipalign -P 16 and arm64 ELF alignment validation."
   ],
   "apps": [
+    {
+      "id": "rokid-nexus",
+      "name": "Rokid Nexus",
+      "category": "Launcher",
+      "type": "combo",
+      "version": "2.6.4",
+      "summary": "Nexus 2.0: native activity cards, media player, route maps and Relay replies.",
+      "description": "A plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.",
+      "author": "Anezium",
+      "sourceUrl": "https://github.com/Anezium/Rokid-Nexus",
+      "phoneRequired": true,
+      "artifacts": [
+        {
+          "target": "phone",
+          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.4/nexus-phone-2.6.4.apk",
+          "sha256": "3b6724011a3fb52980fb2cbd70c35ac648cc9b2628e92b0af27afd31fd74c1d0",
+          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
+          "sizeBytes": 20456274,
+          "packageName": "com.anezium.rokidbus.phone",
+          "versionCode": 20604,
+          "versionName": "2.6.4"
+        },
+        {
+          "target": "glasses",
+          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.4/nexus-glasses-2.6.4.apk",
+          "sha256": "9e009435c06e955089b1bc93f917cf5579cdf2080a4c4a644f3627e6748a5bce",
+          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
+          "sizeBytes": 21284755,
+          "packageName": "com.anezium.rokidbus.glasses",
+          "versionCode": 20604,
+          "versionName": "2.6.4"
+        }
+      ],
+      "releases": [
+        {
+          "version": "2.6.4",
+          "date": "2026-12-09T11:52:09Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.4",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.6.3",
+          "date": "2026-11-22T12:39:03Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.3",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-11-14T19:44:23Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-11-14T12:05:19Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.5.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-08T23:27:19Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.4.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-08T00:50:42Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.2.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.0.4",
+          "date": "2026-11-07T10:09:30Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.4",
+          "notes": "\n- **A clean Relay notification list.** Answered or removed Relay notifications\n  leave Notifications instead of piling up as “REMOVED”. An open conversation\n  stays available for consecutive replies until you leave its screen.\n- Keep expired and purged notification cards harmless without disturbing the\n  launcher's navigation or the notification history of other plugins.\n\nInstall **Relay 1.4.2 and the glasses hub 2.0.4** for the complete reply fix,\nincluding filtering your own reply echoes before display and read-aloud. The\nphone APK is also versioned 2.0.4; phone hubs 2.0.0 to 2.0.3 remain compatible.\nPlugins and SDK requirements are unchanged.\n\n",
+          "changes": []
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-11-03T18:43:40Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.3",
+          "notes": null,
+          "changes": []
+        }
+      ],
+      "screenshotAssets": [
+        "rokid-nexus-1.png",
+        "rokid-nexus-2.png",
+        "rokid-nexus-3.png",
+        "rokid-nexus-4.png",
+        "rokid-nexus-5.png"
+      ],
+      "listing": {
+        "descriptionMarkdown": "## Nexus 2.0\n\nA plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.\n\nChoose when each plugin activity floats over the glasses, or keep only its card in Activities. Update Media Deck, Navigation and Relay for their native launcher pages. Favorite app shortcuts and internally planned public-transport journeys are not included in this release.\n\n## About\nRokid Nexus is a plugin platform for Rokid AR glasses RV101. It installs a phone app that manages glasses apps, which run as isolated plugins on the glasses HUD.\n\n## Key features\n- Plugins run in separate processes on the glasses, appearing only after user approval\n- Declarative HUD surfaces: cards, timed lines, media decks, and images\n- In-app Nexus Store installs and updates plugins securely with signature verification\n\n## Plugins include\n- Lens: live translation with camera streaming and offline OCR\n- Feeds: Bluesky and X timelines with photo viewing\n- Transit: nearby stops and live departures\n- Lyrics: time-synced lyrics for music playing on the phone\n- Media Deck: now playing info with controls\n- Photos Sync: copies glasses photos to phone gallery\n\n## How it works\n- Install the Nexus phone app\n- Follow onboarding to push the glasses app via Rokid link\n- Enable accessibility service on glasses\n- Install plugins from the Nexus Store\n\n## Requirements\n- Rokid Glasses RV101\n- Companion Android phone (Android 11+)\n\n## Notes\n- Plugins request capabilities per user approval\n- Phone app updates from GitHub releases; glasses and plugins update over the link and store"
+      },
+      "publishedAt": "2026-12-09T11:52:09Z",
+      "newUntil": "2026-12-11T11:52:09.000Z",
+      "iconAsset": "rokid-nexus.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/rokid-nexus.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-1.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-2.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-3.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-4.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-5.png"
+      ]
+    },
     {
       "id": "smartcam",
       "author": "ShaBP",
@@ -3620,119 +3733,6 @@
       "screenshotAssets": []
     },
     {
-      "id": "rokid-nexus",
-      "name": "Rokid Nexus",
-      "category": "Launcher",
-      "type": "combo",
-      "version": "2.6.3",
-      "summary": "Nexus 2.0: native activity cards, media player, route maps and Relay replies.",
-      "description": "A plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.",
-      "author": "Anezium",
-      "sourceUrl": "https://github.com/Anezium/Rokid-Nexus",
-      "phoneRequired": true,
-      "artifacts": [
-        {
-          "target": "phone",
-          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.3/nexus-phone-2.6.3.apk",
-          "sha256": "1c6e97598470bf4d0d59bece974ac4dc9124e0ed51f880e4cb4fc0e98edc58f9",
-          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
-          "sizeBytes": 20456274,
-          "packageName": "com.anezium.rokidbus.phone",
-          "versionCode": 20603,
-          "versionName": "2.6.3"
-        },
-        {
-          "target": "glasses",
-          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.3/nexus-glasses-2.6.3.apk",
-          "sha256": "fea567934a6a95916693b1dba417487452402393d60ee014230687a5772291eb",
-          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
-          "sizeBytes": 21284755,
-          "packageName": "com.anezium.rokidbus.glasses",
-          "versionCode": 20603,
-          "versionName": "2.6.3"
-        }
-      ],
-      "releases": [
-        {
-          "version": "2.6.3",
-          "date": "2026-11-22T12:39:03Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.3",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.6.0",
-          "date": "2026-11-14T19:44:23Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-11-14T12:05:19Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.5.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-08T23:27:19Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.4.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-11-08T00:50:42Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.2.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.0.4",
-          "date": "2026-11-07T10:09:30Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.4",
-          "notes": "\n- **A clean Relay notification list.** Answered or removed Relay notifications\n  leave Notifications instead of piling up as “REMOVED”. An open conversation\n  stays available for consecutive replies until you leave its screen.\n- Keep expired and purged notification cards harmless without disturbing the\n  launcher's navigation or the notification history of other plugins.\n\nInstall **Relay 1.4.2 and the glasses hub 2.0.4** for the complete reply fix,\nincluding filtering your own reply echoes before display and read-aloud. The\nphone APK is also versioned 2.0.4; phone hubs 2.0.0 to 2.0.3 remain compatible.\nPlugins and SDK requirements are unchanged.\n\n",
-          "changes": []
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-11-03T18:43:40Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.3",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-11-02T21:11:38Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.2",
-          "notes": null,
-          "changes": []
-        }
-      ],
-      "screenshotAssets": [
-        "rokid-nexus-1.png",
-        "rokid-nexus-2.png",
-        "rokid-nexus-3.png",
-        "rokid-nexus-4.png",
-        "rokid-nexus-5.png"
-      ],
-      "listing": {
-        "descriptionMarkdown": "## Nexus 2.0\n\nA plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.\n\nChoose when each plugin activity floats over the glasses, or keep only its card in Activities. Update Media Deck, Navigation and Relay for their native launcher pages. Favorite app shortcuts and internally planned public-transport journeys are not included in this release.\n\n## About\nRokid Nexus is a plugin platform for Rokid AR glasses RV101. It installs a phone app that manages glasses apps, which run as isolated plugins on the glasses HUD.\n\n## Key features\n- Plugins run in separate processes on the glasses, appearing only after user approval\n- Declarative HUD surfaces: cards, timed lines, media decks, and images\n- In-app Nexus Store installs and updates plugins securely with signature verification\n\n## Plugins include\n- Lens: live translation with camera streaming and offline OCR\n- Feeds: Bluesky and X timelines with photo viewing\n- Transit: nearby stops and live departures\n- Lyrics: time-synced lyrics for music playing on the phone\n- Media Deck: now playing info with controls\n- Photos Sync: copies glasses photos to phone gallery\n\n## How it works\n- Install the Nexus phone app\n- Follow onboarding to push the glasses app via Rokid link\n- Enable accessibility service on glasses\n- Install plugins from the Nexus Store\n\n## Requirements\n- Rokid Glasses RV101\n- Companion Android phone (Android 11+)\n\n## Notes\n- Plugins request capabilities per user approval\n- Phone app updates from GitHub releases; glasses and plugins update over the link and store"
-      },
-      "publishedAt": "2026-11-22T12:39:03Z",
-      "newUntil": "2026-11-24T12:39:03.000Z",
-      "iconAsset": "rokid-nexus.png",
-      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/rokid-nexus.png",
-      "screenshotUrls": [
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-1.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-2.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-3.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-4.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-5.png"
-      ]
-    },
-    {
       "id": "rokid-phone-mirroring",
       "name": "Rokid Phone Mirroring",
       "category": "Utility",
@@ -4804,7 +4804,9 @@
       "screenshotAssets": [],
       "listing": {
         "descriptionMarkdown": "## About\nShows nearby towns, roads, and rivers on an offline map of Spain in the Rokid Glasses HUD. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures.\n\n## Requirements\nInstall both APKs. Requires Android 12 or later, Hi Rokid, and Rokid Glasses with the green display.\n\n## Free trial and license\nThe 7-day free trial starts at first activation in the Android app. After the trial, continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge.\n\n[Purchase, screenshot, and setup instructions](https://fenixfire8.gumroad.com/l/phmyxd)"
-      }
+      },
+      "iconAsset": "vfr-glass-hud.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/vfr-glass-hud.png"
     },
     {
       "id": "warlock-camera",
