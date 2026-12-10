@@ -135,7 +135,7 @@
       "type": "glasses",
       "version": "2.2.12",
       "summary": "Record hands-free or combine a Rokid interval session into one video.",
-      "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
+      "description": "SmartCam records hands-free on Rokid AI Glasses. It uses the glasses’ standard electronic stabilization where supported, and plain clip-only saves are faster when no re-encoding is needed. Free combines native Rokid interval clips at 1× without added music and includes Constant Recording and timed clips. Pro adds a centered 4:3 landscape crop for continuous SmartCam recordings, music, 3× export at 30 fps, MARK, Total Recall, and additional intervals.",
       "phoneRequired": false,
       "artifacts": [
         {
@@ -149,7 +149,7 @@
         }
       ],
       "listing": {
-        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
+        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## Recording and saving\nSmartCam requests standard electronic stabilization for its recordings where the glasses support it. Plain clip-only saves can skip re-encoding when possible. After saving, SmartCam returns to the main recording menu.\n\n## SmartCam Pro\nExport a centered 4:3 landscape crop from continuous SmartCam recordings, add a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and preserves the original format set in Hi Rokid. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
       },
       "releases": [
         {
