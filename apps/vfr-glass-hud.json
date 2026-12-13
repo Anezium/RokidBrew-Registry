@@ -3,34 +3,34 @@
   "name": "VFR Glass HUD",
   "category": "Navigation",
   "type": "combo",
-  "version": "0.1.10",
-  "summary": "Offline map of Spain in the Rokid Glasses HUD.",
-  "description": "Shows nearby towns, roads, and rivers on an offline map of Spain in the Rokid Glasses HUD. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures. Requires Android 12+, Hi Rokid, and Rokid Glasses with the green display. The 7-day free trial starts at first activation in the Android app. After the trial, continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge. https://fenixfire8.gumroad.com/l/phmyxd",
+  "version": "0.2.0",
+  "summary": "Offline maps of Spain and downloadable regions in the Rokid HUD.",
+  "description": "Spain is included. Download general-coverage maps for other countries and regions on the phone and send them to the glasses for offline use. Detail varies by region. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures. Requires Android 12+, Hi Rokid, and Rokid Glasses with the green display. 7-day free trial. Continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge. https://fenixfire8.gumroad.com/l/phmyxd",
   "phoneRequired": true,
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads/releases/download/v0.1.10/vfr-glass-hud-android-glasses-0.1.10.apk",
-      "sha256": "9f3a578457d8b9acb59fb43bc3991cd4560dc3c302e094091456b5f5757b005c",
-      "sizeBytes": 62114661,
+      "url": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads/releases/download/v0.2.0/vfr-glass-hud-android-glasses-0.2.0.apk",
+      "sha256": "881d63e6adc30f73f954042c5c821d4881f833222f38f7be9c0399d66d35222f",
+      "sizeBytes": 62278501,
       "packageName": "org.vfrhud.glasses",
-      "versionCode": 11,
-      "versionName": "0.1.10"
+      "versionCode": 19,
+      "versionName": "0.2.0"
     },
     {
       "target": "phone",
-      "url": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads/releases/download/v0.1.10/vfr-glass-hud-android-phone-0.1.10.apk",
-      "sha256": "bf12f4157413baa28c91604d9bb6b536cffdd21ea3081f82b165f39106763395",
-      "sizeBytes": 63446376,
+      "url": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads/releases/download/v0.2.0/vfr-glass-hud-android-phone-0.2.0.apk",
+      "sha256": "06818b68219449a10eac07eec0a529e238f84c832c2cb3f016afe9830b2e26c4",
+      "sizeBytes": 64208513,
       "packageName": "org.vfrhud.phone",
-      "versionCode": 11,
-      "versionName": "0.1.10"
+      "versionCode": 19,
+      "versionName": "0.2.0"
     }
   ],
   "author": "Jaime",
   "sourceUrl": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads",
   "screenshotAssets": [],
   "listing": {
-    "descriptionMarkdown": "## About\nShows nearby towns, roads, and rivers on an offline map of Spain in the Rokid Glasses HUD. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures.\n\n## Requirements\nInstall both APKs. Requires Android 12 or later, Hi Rokid, and Rokid Glasses with the green display.\n\n## Free trial and license\nThe 7-day free trial starts at first activation in the Android app. After the trial, continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge.\n\n[Purchase, screenshot, and setup instructions](https://fenixfire8.gumroad.com/l/phmyxd)"
+    "descriptionMarkdown": "## About\nSpain is included. Download general-coverage maps for other countries and regions on the phone and send them to the glasses for offline use. Detail varies by region. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures.\n\n## Requirements\nInstall both APKs. Requires Android 12+, Hi Rokid, and Rokid Glasses with the green display. Update the existing commercial APKs without uninstalling.\n\n## Free trial and license\n7-day free trial. Continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge.\n\n[Purchase and setup](https://fenixfire8.gumroad.com/l/phmyxd) · [Map catalog and attributions](https://vfr-glass-hud-mapas.fenixfirereloaded.chatgpt.site/)"
   }
 }
