@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:00:30.297Z",
+  "generatedAt": "2026-12-13T13:15:37.029Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -13,195 +13,6 @@
     "Release APK assets were checked with zipalign -P 16 and arm64 ELF alignment validation."
   ],
   "apps": [
-    {
-      "id": "rokid-nexus",
-      "name": "Rokid Nexus",
-      "category": "Launcher",
-      "type": "combo",
-      "version": "2.6.4",
-      "summary": "Nexus 2.0: native activity cards, media player, route maps and Relay replies.",
-      "description": "A plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.",
-      "author": "Anezium",
-      "sourceUrl": "https://github.com/Anezium/Rokid-Nexus",
-      "phoneRequired": true,
-      "artifacts": [
-        {
-          "target": "phone",
-          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.4/nexus-phone-2.6.4.apk",
-          "sha256": "3b6724011a3fb52980fb2cbd70c35ac648cc9b2628e92b0af27afd31fd74c1d0",
-          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
-          "sizeBytes": 20456274,
-          "packageName": "com.anezium.rokidbus.phone",
-          "versionCode": 20604,
-          "versionName": "2.6.4"
-        },
-        {
-          "target": "glasses",
-          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.4/nexus-glasses-2.6.4.apk",
-          "sha256": "9e009435c06e955089b1bc93f917cf5579cdf2080a4c4a644f3627e6748a5bce",
-          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
-          "sizeBytes": 21284755,
-          "packageName": "com.anezium.rokidbus.glasses",
-          "versionCode": 20604,
-          "versionName": "2.6.4"
-        }
-      ],
-      "releases": [
-        {
-          "version": "2.6.4",
-          "date": "2026-12-09T11:52:09Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.4",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.6.3",
-          "date": "2026-11-22T12:39:03Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.3",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.6.0",
-          "date": "2026-11-14T19:44:23Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-11-14T12:05:19Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.5.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-08T23:27:19Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.4.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-11-08T00:50:42Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.2.0",
-          "notes": null,
-          "changes": []
-        },
-        {
-          "version": "2.0.4",
-          "date": "2026-11-07T10:09:30Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.4",
-          "notes": "\n- **A clean Relay notification list.** Answered or removed Relay notifications\n  leave Notifications instead of piling up as “REMOVED”. An open conversation\n  stays available for consecutive replies until you leave its screen.\n- Keep expired and purged notification cards harmless without disturbing the\n  launcher's navigation or the notification history of other plugins.\n\nInstall **Relay 1.4.2 and the glasses hub 2.0.4** for the complete reply fix,\nincluding filtering your own reply echoes before display and read-aloud. The\nphone APK is also versioned 2.0.4; phone hubs 2.0.0 to 2.0.3 remain compatible.\nPlugins and SDK requirements are unchanged.\n\n",
-          "changes": []
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-11-03T18:43:40Z",
-          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.3",
-          "notes": null,
-          "changes": []
-        }
-      ],
-      "screenshotAssets": [
-        "rokid-nexus-1.png",
-        "rokid-nexus-2.png",
-        "rokid-nexus-3.png",
-        "rokid-nexus-4.png",
-        "rokid-nexus-5.png"
-      ],
-      "listing": {
-        "descriptionMarkdown": "## Nexus 2.0\n\nA plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.\n\nChoose when each plugin activity floats over the glasses, or keep only its card in Activities. Update Media Deck, Navigation and Relay for their native launcher pages. Favorite app shortcuts and internally planned public-transport journeys are not included in this release.\n\n## About\nRokid Nexus is a plugin platform for Rokid AR glasses RV101. It installs a phone app that manages glasses apps, which run as isolated plugins on the glasses HUD.\n\n## Key features\n- Plugins run in separate processes on the glasses, appearing only after user approval\n- Declarative HUD surfaces: cards, timed lines, media decks, and images\n- In-app Nexus Store installs and updates plugins securely with signature verification\n\n## Plugins include\n- Lens: live translation with camera streaming and offline OCR\n- Feeds: Bluesky and X timelines with photo viewing\n- Transit: nearby stops and live departures\n- Lyrics: time-synced lyrics for music playing on the phone\n- Media Deck: now playing info with controls\n- Photos Sync: copies glasses photos to phone gallery\n\n## How it works\n- Install the Nexus phone app\n- Follow onboarding to push the glasses app via Rokid link\n- Enable accessibility service on glasses\n- Install plugins from the Nexus Store\n\n## Requirements\n- Rokid Glasses RV101\n- Companion Android phone (Android 11+)\n\n## Notes\n- Plugins request capabilities per user approval\n- Phone app updates from GitHub releases; glasses and plugins update over the link and store"
-      },
-      "publishedAt": "2026-12-09T11:52:09Z",
-      "newUntil": "2026-12-11T11:52:09.000Z",
-      "iconAsset": "rokid-nexus.png",
-      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/rokid-nexus.png",
-      "screenshotUrls": [
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-1.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-2.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-3.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-4.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-5.png"
-      ]
-    },
-    {
-      "id": "smartcam",
-      "author": "ShaBP",
-      "sourceUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
-      "name": "SmartCam",
-      "category": "Camera",
-      "type": "glasses",
-      "version": "2.2.12",
-      "summary": "Record hands-free or combine a Rokid interval session into one video.",
-      "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
-      "phoneRequired": false,
-      "artifacts": [
-        {
-          "target": "glasses",
-          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.12/SmartCam-Freemium-v2.2.12.apk",
-          "sha256": "c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0",
-          "sizeBytes": 29807954,
-          "packageName": "com.shabp.rokid.intervalrecorder",
-          "versionCode": 48,
-          "versionName": "2.2.12"
-        }
-      ],
-      "listing": {
-        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
-      },
-      "releases": [
-        {
-          "version": "2.2.12",
-          "date": "2026-12-08T07:56:48Z",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.12",
-          "notes": "### What’s new\n- SmartCam requests Rokid’s built-in electronic stabilization for every in-app recording on supported glasses. There’s no stabilization toggle or on-screen EIS label.\n- Plain saves and compatible clip joins skip re-encoding when possible, preserving the original picture and audio. Music, 3× speed, and 4:3 cropping still use the editing path.\n- A successful save returns to the main recording menu, including after combining native Rokid interval clips. Native interval capture settings in Hi Rokid are unchanged.\n\nInstall the signed APK over your existing SmartCam installation using Hi Rokid Toolbox.\n\n**APK SHA-256:** `c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0`",
-          "changes": [
-            "SmartCam requests Rokid’s built-in electronic stabilization for every in-app recording on supported glasses. There’s no stabilization toggle or on-screen EIS label.",
-            "Plain saves and compatible clip joins skip re-encoding when possible, preserving the original picture and audio. Music, 3× speed, and 4:3 cropping still use the editing path.",
-            "A successful save returns to the main recording menu, including after combining native Rokid interval clips. Native interval capture settings in Hi Rokid are unchanged."
-          ]
-        },
-        {
-          "version": "2.2.11",
-          "date": "2026-12-02T22:48:12Z",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.11",
-          "notes": "### Fixed\n- **Combine Interval Clips** preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.\n- SmartCam Pro still offers centered **4:3 landscape** export for continuous recordings made in SmartCam.\n\nInstall over the existing commercial app without uninstalling. Version code: `47`.\n\nAPK SHA-256: `b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d`.",
-          "changes": [
-            "Combine Interval Clips preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.",
-            "SmartCam Pro still offers centered 4:3 landscape export for continuous recordings made in SmartCam."
-          ]
-        },
-        {
-          "version": "2.2.9",
-          "date": "2026-11-29",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.9",
-          "notes": "Signed in-place update for existing SmartCam installations.",
-          "changes": [
-            "Combine a Rokid interval session at 1× for free. Pro adds music and 3× export at 30 fps.",
-            "Fade to black at each clip boundary and follow export progress on the glasses.",
-            "Combine & Replace verifies the finished video before removing the originals."
-          ]
-        },
-        {
-          "version": "2.2.7",
-          "date": "2026-11-24",
-          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
-          "notes": "SmartCam 2.2.7 is a signed in-place update for existing SmartCam installations.",
-          "changes": [
-            "Joins the selected clips into one MP4 and trims the opening fade on save.",
-            "Adds Chill and Upbeat soundtracks and 3× export at 30 fps with SmartCam Pro.",
-            "Enables commercial Pro checkout on the SmartCam website."
-          ]
-        }
-      ],
-      "iconAsset": "smartcam.png",
-      "publishedAt": "2026-12-08T07:56:48Z",
-      "newUntil": "2026-12-10T07:56:48.000Z",
-      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/smartcam.png",
-      "screenshotAssets": []
-    },
     {
       "id": "rokid-relay",
       "name": "Rokid Relay",
@@ -3733,6 +3544,119 @@
       "screenshotAssets": []
     },
     {
+      "id": "rokid-nexus",
+      "name": "Rokid Nexus",
+      "category": "Launcher",
+      "type": "combo",
+      "version": "2.6.4",
+      "summary": "Nexus 2.0: native activity cards, media player, route maps and Relay replies.",
+      "description": "A plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.",
+      "author": "Anezium",
+      "sourceUrl": "https://github.com/Anezium/Rokid-Nexus",
+      "phoneRequired": true,
+      "artifacts": [
+        {
+          "target": "phone",
+          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.4/nexus-phone-2.6.4.apk",
+          "sha256": "3b6724011a3fb52980fb2cbd70c35ac648cc9b2628e92b0af27afd31fd74c1d0",
+          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
+          "sizeBytes": 20456274,
+          "packageName": "com.anezium.rokidbus.phone",
+          "versionCode": 20604,
+          "versionName": "2.6.4"
+        },
+        {
+          "target": "glasses",
+          "url": "https://github.com/Anezium/Rokid-Nexus/releases/download/v2.6.4/nexus-glasses-2.6.4.apk",
+          "sha256": "9e009435c06e955089b1bc93f917cf5579cdf2080a4c4a644f3627e6748a5bce",
+          "signerSha256": "f5e938e2e79b0526b31e40d36c8c19098450c1636b7e14a306681b4effddf81c",
+          "sizeBytes": 21284755,
+          "packageName": "com.anezium.rokidbus.glasses",
+          "versionCode": 20604,
+          "versionName": "2.6.4"
+        }
+      ],
+      "releases": [
+        {
+          "version": "2.6.4",
+          "date": "2026-12-09T11:52:09Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.4",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.6.3",
+          "date": "2026-11-22T12:39:03Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.3",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-11-14T19:44:23Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.6.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-11-14T12:05:19Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.5.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-08T23:27:19Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.4.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-08T00:50:42Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.2.0",
+          "notes": null,
+          "changes": []
+        },
+        {
+          "version": "2.0.4",
+          "date": "2026-11-07T10:09:30Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.4",
+          "notes": "\n- **A clean Relay notification list.** Answered or removed Relay notifications\n  leave Notifications instead of piling up as “REMOVED”. An open conversation\n  stays available for consecutive replies until you leave its screen.\n- Keep expired and purged notification cards harmless without disturbing the\n  launcher's navigation or the notification history of other plugins.\n\nInstall **Relay 1.4.2 and the glasses hub 2.0.4** for the complete reply fix,\nincluding filtering your own reply echoes before display and read-aloud. The\nphone APK is also versioned 2.0.4; phone hubs 2.0.0 to 2.0.3 remain compatible.\nPlugins and SDK requirements are unchanged.\n\n",
+          "changes": []
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-11-03T18:43:40Z",
+          "sourceReleaseUrl": "https://github.com/Anezium/Rokid-Nexus/releases/tag/v2.0.3",
+          "notes": null,
+          "changes": []
+        }
+      ],
+      "screenshotAssets": [
+        "rokid-nexus-1.png",
+        "rokid-nexus-2.png",
+        "rokid-nexus-3.png",
+        "rokid-nexus-4.png",
+        "rokid-nexus-5.png"
+      ],
+      "listing": {
+        "descriptionMarkdown": "## Nexus 2.0\n\nA plugin platform for Rokid AR glasses. Nexus 2.0 adds a native launcher with interactive activity cards, an integrated media player, route maps, notification history and explicit conversation replies. Plugins run on the phone and render through one glasses hub. Update both hubs together.\n\nChoose when each plugin activity floats over the glasses, or keep only its card in Activities. Update Media Deck, Navigation and Relay for their native launcher pages. Favorite app shortcuts and internally planned public-transport journeys are not included in this release.\n\n## About\nRokid Nexus is a plugin platform for Rokid AR glasses RV101. It installs a phone app that manages glasses apps, which run as isolated plugins on the glasses HUD.\n\n## Key features\n- Plugins run in separate processes on the glasses, appearing only after user approval\n- Declarative HUD surfaces: cards, timed lines, media decks, and images\n- In-app Nexus Store installs and updates plugins securely with signature verification\n\n## Plugins include\n- Lens: live translation with camera streaming and offline OCR\n- Feeds: Bluesky and X timelines with photo viewing\n- Transit: nearby stops and live departures\n- Lyrics: time-synced lyrics for music playing on the phone\n- Media Deck: now playing info with controls\n- Photos Sync: copies glasses photos to phone gallery\n\n## How it works\n- Install the Nexus phone app\n- Follow onboarding to push the glasses app via Rokid link\n- Enable accessibility service on glasses\n- Install plugins from the Nexus Store\n\n## Requirements\n- Rokid Glasses RV101\n- Companion Android phone (Android 11+)\n\n## Notes\n- Plugins request capabilities per user approval\n- Phone app updates from GitHub releases; glasses and plugins update over the link and store"
+      },
+      "publishedAt": "2026-12-09T11:52:09Z",
+      "newUntil": "2026-12-11T11:52:09.000Z",
+      "iconAsset": "rokid-nexus.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/rokid-nexus.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-1.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-2.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-3.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-4.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-nexus-5.png"
+      ]
+    },
+    {
       "id": "rokid-phone-mirroring",
       "name": "Rokid Phone Mirroring",
       "category": "Utility",
@@ -4580,6 +4504,82 @@
       ]
     },
     {
+      "id": "smartcam",
+      "author": "ShaBP",
+      "sourceUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
+      "name": "SmartCam",
+      "category": "Camera",
+      "type": "glasses",
+      "version": "2.2.12",
+      "summary": "Record hands-free or combine a Rokid interval session into one video.",
+      "description": "SmartCam runs on Rokid AI Glasses. Combine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW. Pro adds music and 3× export at 30 fps, plus MARK, Total Recall, and more intervals. Processing stays on the glasses.",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.12/SmartCam-Freemium-v2.2.12.apk",
+          "sha256": "c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0",
+          "sizeBytes": 29807954,
+          "packageName": "com.shabp.rokid.intervalrecorder",
+          "versionCode": 48,
+          "versionName": "2.2.12"
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## Free\nCombine a Rokid interval session into one MP4 at 1× without added music. Free also includes Constant Recording (roughly 10 seconds saved per minute) and five-second clips every minute with NOW.\n\n## SmartCam Pro\nAdd a Chill or Upbeat soundtrack, export at 3× at 30 fps, mark highlights, save marked clips only, use Total Recall, or choose 3- and 5-minute intervals. Total Recall keeps roughly the last three minutes in full plus earlier highlights. [Activate Pro](https://smartcam-pro.pages.dev/) with the code shown on your glasses. One-time launch price $4.99 USD.\n\n## Combine Interval Clips\nChoose a session recorded with Rokid’s built-in Interval Recording. SmartCam shows export progress and fades between clips. This feature needs All files access on Android 11 or later. Combine & Replace removes the source clips after verifying the exported MP4.\n\n## Recording privacy\nSmartCam requires camera and microphone permissions for recording. Video and audio stay on the glasses."
+      },
+      "releases": [
+        {
+          "version": "2.2.12",
+          "date": "2026-12-08T07:56:48Z",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.12",
+          "notes": "### What’s new\n- SmartCam requests Rokid’s built-in electronic stabilization for every in-app recording on supported glasses. There’s no stabilization toggle or on-screen EIS label.\n- Plain saves and compatible clip joins skip re-encoding when possible, preserving the original picture and audio. Music, 3× speed, and 4:3 cropping still use the editing path.\n- A successful save returns to the main recording menu, including after combining native Rokid interval clips. Native interval capture settings in Hi Rokid are unchanged.\n\nInstall the signed APK over your existing SmartCam installation using Hi Rokid Toolbox.\n\n**APK SHA-256:** `c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0`",
+          "changes": [
+            "SmartCam requests Rokid’s built-in electronic stabilization for every in-app recording on supported glasses. There’s no stabilization toggle or on-screen EIS label.",
+            "Plain saves and compatible clip joins skip re-encoding when possible, preserving the original picture and audio. Music, 3× speed, and 4:3 cropping still use the editing path.",
+            "A successful save returns to the main recording menu, including after combining native Rokid interval clips. Native interval capture settings in Hi Rokid are unchanged."
+          ]
+        },
+        {
+          "version": "2.2.11",
+          "date": "2026-12-02T22:48:12Z",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.11",
+          "notes": "### Fixed\n- **Combine Interval Clips** preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.\n- SmartCam Pro still offers centered **4:3 landscape** export for continuous recordings made in SmartCam.\n\nInstall over the existing commercial app without uninstalling. Version code: `47`.\n\nAPK SHA-256: `b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d`.",
+          "changes": [
+            "Combine Interval Clips preserves the native Rokid recording format set in Hi Rokid. It no longer offers a Portrait/Landscape selector.",
+            "SmartCam Pro still offers centered 4:3 landscape export for continuous recordings made in SmartCam."
+          ]
+        },
+        {
+          "version": "2.2.9",
+          "date": "2026-11-29",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.9",
+          "notes": "Signed in-place update for existing SmartCam installations.",
+          "changes": [
+            "Combine a Rokid interval session at 1× for free. Pro adds music and 3× export at 30 fps.",
+            "Fade to black at each clip boundary and follow export progress on the glasses.",
+            "Combine & Replace verifies the finished video before removing the originals."
+          ]
+        },
+        {
+          "version": "2.2.7",
+          "date": "2026-11-24",
+          "sourceReleaseUrl": "https://github.com/ShaBP/smartcam-rokid-apk",
+          "notes": "SmartCam 2.2.7 is a signed in-place update for existing SmartCam installations.",
+          "changes": [
+            "Joins the selected clips into one MP4 and trims the opening fade on save.",
+            "Adds Chill and Upbeat soundtracks and 3× export at 30 fps with SmartCam Pro.",
+            "Enables commercial Pro checkout on the SmartCam website."
+          ]
+        }
+      ],
+      "iconAsset": "smartcam.png",
+      "publishedAt": "2026-12-08T07:56:48Z",
+      "newUntil": "2026-12-10T07:56:48.000Z",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/smartcam.png",
+      "screenshotAssets": []
+    },
+    {
       "id": "talk-with-pen",
       "name": "Talk with Pen",
       "category": "AI",
@@ -4801,12 +4801,17 @@
       ],
       "author": "Jaime",
       "sourceUrl": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads",
-      "screenshotAssets": [],
+      "screenshotAssets": [
+        "vfr-glass-hud-ring01-patilla.png"
+      ],
       "listing": {
-        "descriptionMarkdown": "## About\nSpain is included. Download general-coverage maps for other countries and regions on the phone and send them to the glasses for offline use. Detail varies by region. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures.\n\n## Requirements\nInstall both APKs. Requires Android 12+, Hi Rokid, and Rokid Glasses with the green display. Update the existing commercial APKs without uninstalling.\n\n## Free trial and license\n7-day free trial. Continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge.\n\n[Purchase and setup](https://fenixfire8.gumroad.com/l/phmyxd) · [Map catalog and attributions](https://vfr-glass-hud-mapas.fenixfirereloaded.chatgpt.site/)"
+        "descriptionMarkdown": "## About\nSpain is included. Download general-coverage maps for other countries and regions on the phone and send them to the glasses for offline use. Detail varies by region. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures.\n\n## Requirements\nInstall both APKs. Requires Android 12+, Hi Rokid, and Rokid Glasses with the green display. Update the existing commercial APKs without uninstalling.\n\n## Free trial and license\n7-day free trial. Continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge.\n\n[Purchase and setup](https://fenixfire8.gumroad.com/l/phmyxd) · [Map catalog and attributions](https://vfr-glass-hud-mapas.fenixfirereloaded.chatgpt.site/)\n\n## Controls\nUse a compatible three-button Ring01 in Music mode with the separate Ring01 Bridge app for zoom and HUD visibility. Click the glasses temple button to rotate North Up, Track Up and Look/IMU. The image shows the actual glasses app in an Android emulator with simulated data."
       },
       "iconAsset": "vfr-glass-hud.png",
-      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/vfr-glass-hud.png"
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/vfr-glass-hud.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/vfr-glass-hud-ring01-patilla.png"
+      ]
     },
     {
       "id": "warlock-camera",
