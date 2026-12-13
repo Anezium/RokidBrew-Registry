@@ -3,24 +3,24 @@
   "name": "Ring01 Bridge",
   "category": "Accessibility",
   "type": "glasses",
-  "version": "1.4.1",
-  "summary": "Remap a compatible three-button Ring01 controller on Rokid Glasses.",
-  "description": "Calibrate the three buttons, assign actions and reverse VFR Glass HUD zoom independently of the app carousel. Requires a compatible Bluetooth Ring01 in Music mode and Android Accessibility. Does not claim R08 compatibility or screen wake. After the trial, only remapping requires a licence. 7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. https://fenixfire8.gumroad.com/l/ukeaqm",
+  "version": "1.5.3",
+  "summary": "Control VFR Glass HUD, Rokid menus and music with a compatible LRG01 / Ring01.",
+  "description": "Use a compatible three-button LRG01 / Ring01 in Music mode. Zoom or hide VFR Glass HUD, move through Rokid menus and control music in Black Visor mode. Android stays active in this mode; waking from system sleep is not guaranteed. Requires Accessibility; not for R08. 7-day trial, then optional one-time US$2 licence. https://fenixfire8.gumroad.com/l/ukeaqm",
   "author": "Jaime",
-  "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/rokid-utilities-2026-12-13",
+  "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/ring01-bridge-v1.5.3",
   "phoneRequired": false,
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/rokid-utilities-2026-12-13/ring01-bridge-rokid-1.4.1.apk",
-      "sha256": "0e3b4b0cf865945d3ba4ba2af03daf62dffeae8227e08ff04e8dc7603bc256fb",
-      "sizeBytes": 2209271,
+      "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/ring01-bridge-v1.5.3/ring01-bridge-rokid-1.5.3.apk",
+      "sha256": "4d527cda72c44499df7b57cf27d4d1d1a4acb808b4c18a9320cf98f0c40427f4",
+      "sizeBytes": 2246135,
       "packageName": "org.vfrhud.ring01",
-      "versionCode": 8,
-      "versionName": "1.4.1"
+      "versionCode": 12,
+      "versionName": "1.5.3"
     }
   ],
   "listing": {
-    "descriptionMarkdown": "## What it does\nCalibrate the three buttons, assign actions and reverse VFR Glass HUD zoom independently of the app carousel. Requires a compatible Bluetooth Ring01 in Music mode and Android Accessibility. Does not claim R08 compatibility or screen wake. After the trial, only remapping requires a licence.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
+    "descriptionMarkdown": "## What it does\n- Control VFR Glass HUD zoom and visibility; reverse zoom independently of the carousel.\n- Move through Rokid menus and supported apps; calibrate the three buttons and adjust double-click behavior.\n- Skip tracks and pause music in Black Visor mode. Double-click the center to return to the Assistant. Black Visor keeps Android active; waking from system sleep is not guaranteed.\n\nRequires a compatible three-button LRG01 / Ring01 in Music mode and Android Accessibility. Does not support the gesture-based R08. The new features were tested in an Android emulator, not on physical glasses.\n\n## Free trial and licence\n7 days free from first online activation, followed by an optional one-time US$2 licence. No automatic charge or ChatGPT account. Existing commercial licences still apply. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
   }
 }
