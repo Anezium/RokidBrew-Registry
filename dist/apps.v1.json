@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T12:41:20.133Z",
+  "generatedAt": "2026-12-13T12:43:40.816Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -1601,6 +1601,8 @@
       "listing": {
         "descriptionMarkdown": "## What it does\nBrowse, preview and recover files from the glasses. The paid upgrade unlocks folder creation and renaming; browsing, copying, moving, restoring and exporting files remain available. Android storage permission is needed.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/pvnahd)."
       },
+      "iconAsset": "glass-files.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/glass-files.png",
       "screenshotAssets": []
     },
     {
@@ -2973,7 +2975,14 @@
       "listing": {
         "descriptionMarkdown": "## What it does\n- Control VFR Glass HUD zoom and visibility; reverse zoom independently of the carousel.\n- Move through Rokid menus and supported apps; calibrate the three buttons and adjust double-click behavior.\n- Skip tracks and pause music in Black Visor mode. Double-click the center to return to the Assistant. Black Visor keeps Android active; waking from system sleep is not guaranteed.\n\nRequires a compatible three-button LRG01 / Ring01 in Music mode and Android Accessibility. Does not support the gesture-based R08. The new features were tested in an Android emulator, not on physical glasses.\n\n## Free trial and licence\n7 days free from first online activation, followed by an optional one-time US$2 licence. No automatic charge or ChatGPT account. Existing commercial licences still apply. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
       },
-      "screenshotAssets": []
+      "screenshotAssets": [
+        "ring01-bridge-app-1.5.3.png"
+      ],
+      "iconAsset": "ring01-bridge.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/ring01-bridge.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-app-1.5.3.png"
+      ]
     },
     {
       "id": "rokid-ai-assistant",
@@ -4990,6 +4999,8 @@
       "listing": {
         "descriptionMarkdown": "## What it does\nOpen the address shown on Rokid Glasses in a browser and enter the six-digit transfer PIN. Use a trusted network; the local transfer uses HTTP. After the trial a licence is needed to start a new receiving session; transfers already underway and saved files remain accessible.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/nvhpaa)."
       },
+      "iconAsset": "wifi-drop.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/wifi-drop.png",
       "screenshotAssets": []
     },
     {
