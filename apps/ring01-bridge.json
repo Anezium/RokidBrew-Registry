@@ -1,0 +1,26 @@
+{
+  "id": "ring01-bridge",
+  "name": "Ring01 Bridge",
+  "category": "Accessibility",
+  "type": "glasses",
+  "version": "1.4.1",
+  "summary": "Remap a compatible three-button Ring01 controller on Rokid Glasses.",
+  "description": "Calibrate the three buttons, assign actions and reverse VFR Glass HUD zoom independently of the app carousel. Requires a compatible Bluetooth Ring01 in Music mode and Android Accessibility. Does not claim R08 compatibility or screen wake. After the trial, only remapping requires a licence. 7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. https://fenixfire8.gumroad.com/l/ukeaqm",
+  "author": "Jaime",
+  "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/rokid-utilities-2026-12-13",
+  "phoneRequired": false,
+  "artifacts": [
+    {
+      "target": "glasses",
+      "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/rokid-utilities-2026-12-13/ring01-bridge-rokid-1.4.1.apk",
+      "sha256": "0e3b4b0cf865945d3ba4ba2af03daf62dffeae8227e08ff04e8dc7603bc256fb",
+      "sizeBytes": 2209271,
+      "packageName": "org.vfrhud.ring01",
+      "versionCode": 8,
+      "versionName": "1.4.1"
+    }
+  ],
+  "listing": {
+    "descriptionMarkdown": "## What it does\nCalibrate the three buttons, assign actions and reverse VFR Glass HUD zoom independently of the app carousel. Requires a compatible Bluetooth Ring01 in Music mode and Android Accessibility. Does not claim R08 compatibility or screen wake. After the trial, only remapping requires a licence.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
+  }
+}
