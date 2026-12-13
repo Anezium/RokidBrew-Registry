@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T12:43:40.816Z",
+  "generatedAt": "2026-12-13T12:57:55.428Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -2976,12 +2976,14 @@
         "descriptionMarkdown": "## What it does\n- Control VFR Glass HUD zoom and visibility; reverse zoom independently of the carousel.\n- Move through Rokid menus and supported apps; calibrate the three buttons and adjust double-click behavior.\n- Skip tracks and pause music in Black Visor mode. Double-click the center to return to the Assistant. Black Visor keeps Android active; waking from system sleep is not guaranteed.\n\nRequires a compatible three-button LRG01 / Ring01 in Music mode and Android Accessibility. Does not support the gesture-based R08. The new features were tested in an Android emulator, not on physical glasses.\n\n## Free trial and licence\n7 days free from first online activation, followed by an optional one-time US$2 licence. No automatic charge or ChatGPT account. Existing commercial licences still apply. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
       },
       "screenshotAssets": [
-        "ring01-bridge-app-1.5.3.png"
+        "ring01-bridge-app-1.5.3.png",
+        "ring01-bridge-button-guide.png"
       ],
       "iconAsset": "ring01-bridge.png",
       "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/ring01-bridge.png",
       "screenshotUrls": [
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-app-1.5.3.png"
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-app-1.5.3.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-button-guide.png"
       ]
     },
     {
