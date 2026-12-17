@@ -14,6 +14,43 @@
   ],
   "apps": [
     {
+      "id": "rokid-tesla-hud",
+      "name": "Tesla HUD for Rokid",
+      "category": "Mobility",
+      "type": "glasses",
+      "version": "0.1.4",
+      "summary": "Read-only Tesla speed and traction-battery display for Rokid AI Glasses over direct Bluetooth LE.",
+      "description": "Tesla HUD shows vehicle speed in km/h and traction battery percentage on display-equipped Rokid AI Glasses. It connects directly via Bluetooth LE with no Android phone companion or bridge. Initial setup uses the vehicle VIN and a physical key card to authorize the read-only Vehicle Monitor role. After setup, the app reconnects automatically while open. Tested on a 2021 Model 3; other Tesla vehicles and firmware combinations have not been verified.",
+      "author": "ShaBP",
+      "sourceUrl": "https://github.com/ShaBP/rokid-tesla-hud-private",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/ShaBP/rokid-tesla-hud-private/releases/download/v0.1.4/Tesla-HUD-Rokid-v0.1.4.apk",
+          "sha256": "9aa10887a11411294504ce70ca8d18c51fa308b2abdca4d3b52cd57d3762def7",
+          "sizeBytes": 2348053,
+          "packageName": "dev.shabp.teslahud",
+          "versionCode": 5,
+          "versionName": "0.1.4"
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## Tesla HUD for Rokid AI Glasses\nDisplays Tesla speed (km/h) and traction battery percentage. The app connects directly to the vehicle over Bluetooth LE and uses the read-only Vehicle Monitor role; it does not send vehicle-control commands.\n\n## Setup and compatibility\nRequires display-equipped Rokid AI Glasses (arm64, Android 8.0 or newer), the vehicle VIN, and a physical key card for one-time setup. No Android phone companion or bridge is required. After setup the app reconnects automatically while open. Tested on one 2021 Model 3; broader compatibility has not been verified. This is a supplementary display, not a replacement for the vehicle’s instruments."
+      },
+      "releases": [
+        {
+          "version": "0.1.4",
+          "date": "2026-12-17",
+          "sourceReleaseUrl": "https://github.com/ShaBP/rokid-tesla-hud-private/releases/tag/v0.1.4",
+          "notes": "Public standalone Android APK for display-equipped Rokid AI Glasses. Read-only vehicle speed and traction-battery display over direct Bluetooth LE."
+        }
+      ],
+      "publishedAt": "2026-12-17T15:28:26.199Z",
+      "newUntil": "2026-12-19T15:28:26.199Z",
+      "screenshotAssets": []
+    },
+    {
       "id": "vfr-glass-hud",
       "name": "VFR Glass HUD",
       "category": "Navigation",
