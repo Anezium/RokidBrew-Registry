@@ -1629,6 +1629,35 @@
       ]
     },
     {
+      "id": "glass-files",
+      "name": "Glass Files",
+      "category": "Utility",
+      "type": "glasses",
+      "version": "1.0.1",
+      "summary": "Browse and organise downloads, photos and documents on Rokid Glasses.",
+      "description": "Browse, preview and recover files from the glasses. The paid upgrade unlocks folder creation and renaming; browsing, copying, moving, restoring and exporting files remain available. Android storage permission is needed. 7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. https://fenixfire8.gumroad.com/l/pvnahd",
+      "author": "Jaime",
+      "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/rokid-utilities-2026-12-13",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/rokid-utilities-2026-12-13/glass-files-rokid-1.0.1.apk",
+          "sha256": "9f78d7e664508720d2ee360dc60d178726dbded9b68dc16653b69d4975edfb98",
+          "sizeBytes": 2205063,
+          "packageName": "org.vfrhud.files",
+          "versionCode": 2,
+          "versionName": "1.0.1"
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## What it does\nBrowse, preview and recover files from the glasses. The paid upgrade unlocks folder creation and renaming; browsing, copying, moving, restoring and exporting files remain available. Android storage permission is needed.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/pvnahd)."
+      },
+      "iconAsset": "glass-files.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/glass-files.png",
+      "screenshotAssets": []
+    },
+    {
       "id": "glasses-reader",
       "name": "GlassesReader",
       "category": "Reader",
@@ -2971,6 +3000,42 @@
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rideflux-02-live-charts.png",
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rideflux-04-trip-recording.png",
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rideflux-06-hud.png"
+      ]
+    },
+    {
+      "id": "ring01-bridge",
+      "name": "Ring01 Bridge",
+      "category": "Accessibility",
+      "type": "glasses",
+      "version": "1.5.4",
+      "summary": "Control VFR Glass HUD, Rokid menus and music with a compatible LRG01 / Ring01.",
+      "description": "Use a compatible three-button LRG01 / Ring01 in Music mode. Zoom or hide VFR Glass HUD, move through Rokid menus and control music in Black Visor mode. Android stays active in this mode; waking from system sleep is not guaranteed. Requires Accessibility; not for R08. 7-day trial, then optional one-time US$2 licence. https://fenixfire8.gumroad.com/l/ukeaqm",
+      "author": "Jaime",
+      "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/ring01-bridge-v1.5.4",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/ring01-bridge-v1.5.4/ring01-bridge-rokid-1.5.4.apk",
+          "sha256": "38cb907b219eb77781c5a8496cf9708b6b7994ff1baa81b02f6bd9c42ca294b2",
+          "sizeBytes": 2344439,
+          "packageName": "org.vfrhud.ring01",
+          "versionCode": 13,
+          "versionName": "1.5.4"
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## What it does\n- Find and pair Bluetooth devices from the glasses; test the three buttons without changing calibration. Check Accessibility status and its local restart history.\n- Control VFR Glass HUD zoom and visibility; reverse zoom independently of the carousel.\n- Move through Rokid menus and supported apps; calibrate the three buttons and adjust double-click behavior.\n- Skip tracks and pause music in Black Visor mode. Double-click the center to return to the Assistant. Black Visor keeps Android active; waking from system sleep is not guaranteed.\n\nRequires a compatible three-button LRG01 / Ring01 in Music mode and Android Accessibility. Does not support the gesture-based R08. The new features were tested in an Android emulator, not on physical glasses.\n\n## Button timing\nFor a double-click, leave a small pause between presses. Three quick center presses change the ring mode; no deliberate pause is needed.\n\n## Free trial and licence\n7 days free from first online activation, followed by an optional one-time US$2 licence. No automatic charge or ChatGPT account. Existing commercial licences still apply. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
+      },
+      "screenshotAssets": [
+        "ring01-bridge-app-1.5.3.png",
+        "ring01-bridge-button-guide.png"
+      ],
+      "iconAsset": "ring01-bridge.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/ring01-bridge.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-app-1.5.3.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-button-guide.png"
       ]
     },
     {
@@ -4924,6 +4989,35 @@
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-wifi-on-3.jpg",
         "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/rokid-wifi-on-4.png"
       ]
+    },
+    {
+      "id": "wifi-drop",
+      "name": "WiFi Drop",
+      "category": "Utility",
+      "type": "glasses",
+      "version": "1.0.1",
+      "summary": "Receive files from a browser on the same local Wi-Fi network.",
+      "description": "Open the address shown on Rokid Glasses in a browser and enter the six-digit transfer PIN. Use a trusted network; the local transfer uses HTTP. After the trial a licence is needed to start a new receiving session; transfers already underway and saved files remain accessible. 7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. https://fenixfire8.gumroad.com/l/nvhpaa",
+      "author": "Jaime",
+      "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/rokid-utilities-2026-12-13",
+      "phoneRequired": false,
+      "artifacts": [
+        {
+          "target": "glasses",
+          "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/rokid-utilities-2026-12-13/wifi-drop-rokid-1.0.1.apk",
+          "sha256": "71cce4aca41dff41d3389d7a7c3c9fea3ad306cd13eec9b3b338ca198a84f52c",
+          "sizeBytes": 2217547,
+          "packageName": "org.vfrhud.wifidrop",
+          "versionCode": 2,
+          "versionName": "1.0.1"
+        }
+      ],
+      "listing": {
+        "descriptionMarkdown": "## What it does\nOpen the address shown on Rokid Glasses in a browser and enter the six-digit transfer PIN. Use a trusted network; the local transfer uses HTTP. After the trial a licence is needed to start a new receiving session; transfers already underway and saved files remain accessible.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/nvhpaa)."
+      },
+      "iconAsset": "wifi-drop.png",
+      "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/wifi-drop.png",
+      "screenshotAssets": []
     },
     {
       "id": "xiaozhi-glasses",

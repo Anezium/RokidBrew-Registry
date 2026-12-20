@@ -1,0 +1,26 @@
+{
+  "id": "glass-files",
+  "name": "Glass Files",
+  "category": "Utility",
+  "type": "glasses",
+  "version": "1.0.1",
+  "summary": "Browse and organise downloads, photos and documents on Rokid Glasses.",
+  "description": "Browse, preview and recover files from the glasses. The paid upgrade unlocks folder creation and renaming; browsing, copying, moving, restoring and exporting files remain available. Android storage permission is needed. 7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. https://fenixfire8.gumroad.com/l/pvnahd",
+  "author": "Jaime",
+  "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/rokid-utilities-2026-12-13",
+  "phoneRequired": false,
+  "artifacts": [
+    {
+      "target": "glasses",
+      "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/rokid-utilities-2026-12-13/glass-files-rokid-1.0.1.apk",
+      "sha256": "9f78d7e664508720d2ee360dc60d178726dbded9b68dc16653b69d4975edfb98",
+      "sizeBytes": 2205063,
+      "packageName": "org.vfrhud.files",
+      "versionCode": 2,
+      "versionName": "1.0.1"
+    }
+  ],
+  "listing": {
+    "descriptionMarkdown": "## What it does\nBrowse, preview and recover files from the glasses. The paid upgrade unlocks folder creation and renaming; browsing, copying, moving, restoring and exporting files remain available. Android storage permission is needed.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/pvnahd)."
+  }
+}
