@@ -1,0 +1,58 @@
+{
+  "id": "airtouch",
+  "name": "AirTouch",
+  "category": "Accessibility",
+  "type": "glasses",
+  "version": "2.1.1",
+  "summary": "Beta: point, pinch and speak to control any app on your glasses.",
+  "description": "Use the apps on your glasses without touching the temple. Show your open hand to the camera, then point: a pointer follows your finger, and a pinch clicks. Fixed voice commands work without the internet in 17 languages, and an optional AI agent does the rest. Beta: tested on virtual glasses, not yet on real ones. Pointing, clicking, scrolling and the fixed voice commands are free. More gestures (Pro) and the AI (credits) are paid for on airtouch.app.",
+  "phoneRequired": false,
+  "artifacts": [
+    {
+      "target": "glasses",
+      "url": "https://github.com/hsb5975/airtouch-release/releases/download/glasses/AirTouch-Glasses-2.1.1.apk",
+      "sha256": "dc8880c2482d4ca57c0f750d30cf440d4d6aba8aee39650fb43dbe8409b8e93d",
+      "sizeBytes": 38637303,
+      "packageName": "com.bluetag.airtouch.glasses",
+      "versionCode": 2,
+      "versionName": "2.1.1"
+    }
+  ],
+  "author": "BLUETAG",
+  "sourceUrl": "https://github.com/hsb5975/airtouch-release",
+  "screenshotAssets": [
+    "airtouch-pointer.png",
+    "airtouch-gestures.png",
+    "airtouch-voice-commands.png",
+    "airtouch-agent.png"
+  ],
+  "listing": {
+    "descriptionMarkdown": "**This is a beta. We tested it on virtual glasses (480 x 640, Android 12 and 16), not yet on real Rokid Glasses.** Please tell us what works on yours and what does not: support@bluetag.co.kr\n\n## What it does\nAirTouch works in every app on the glasses, so you do not have to touch the temple.\n\n- **With your hand:** show your open hand first, about 40 cm in front of you, then point. A pointer on the display follows your finger, and a pinch clicks. An open hand that moves up or down scrolls.\n- **With your voice:** \"open YouTube\", \"go back\", \"scroll down\", \"volume up\", \"next track\", \"show notifications\" and more. The glasses understand these fixed commands by themselves, without the internet, in 17 languages.\n- **With the AI agent (optional):** say anything else, and it taps, scrolls and writes in your apps for you. It asks before it sends, books or deletes something, and leaves payments and passwords to you.\n\n## Set up\n1. Open AirTouch on the glasses, read what its accessibility service does, and agree.\n2. A list of accessibility services opens. Turn AirTouch on there.\n3. Rokid Glasses turn this service off when you fold them. With this line, entered once from a computer, AirTouch turns it on again whenever you open it: `adb shell pm grant com.bluetag.airtouch.glasses android.permission.WRITE_SECURE_SETTINGS`\n4. For voice commands without the internet, the glasses download one file of 32 to 87 MB, once.\n\nEvery step with explanations: https://airtouch.app/glasses/\n\n## Price\nPointing, clicking, scrolling and the fixed voice commands are free and need no account. More gestures (Pro) and the AI (credits) cost money and are sold on airtouch.app only. The app itself sells nothing and shows no ads.\n\n## Privacy\n- Camera images and hand data never leave the glasses.\n- The fixed commands are understood on the glasses.\n- Only if you sign in, agree to the AI and have credits, whatever else is said while the agent is on goes as sound through our server to OpenAI, which writes it down. While the agent works, OpenAI also gets what is on the screen. Screens of banks, payments and passwords are hidden from it.\n- Privacy policy: https://airtouch.app/legal/privacy/\n\nAirTouch is closed source, made by BLUETAG in Korea. Hand gestures need the camera, so they turn off after one minute without a hand to save the battery."
+  },
+  "publishedAt": "2026-12-24T11:41:34Z",
+  "releases": [
+    {
+      "version": "2.1.1",
+      "date": "2026-12-24T11:41:34Z",
+      "sourceReleaseUrl": "https://github.com/hsb5975/airtouch-release/releases/tag/glasses-v2.1.1",
+      "notes": "First version in RokidBrew. AirTouch turns its accessibility service on again after the glasses were folded, and restarts it when it has stopped although Android shows it as on.",
+      "changes": [
+        "Hand gestures seen by the glasses' camera: pointer, pinch to click, scroll",
+        "Voice commands without the internet in 17 languages",
+        "The accessibility service comes back after folding"
+      ]
+    }
+  ],
+  "update": {
+    "source": "githubReleaseAssets",
+    "repo": "hsb5975/airtouch-release",
+    "release": "glasses",
+    "assets": [
+      {
+        "target": "glasses",
+        "match": "^AirTouch-Glasses-v?(?<version>\\d+(?:\\.\\d+)*)\\.apk$",
+        "packageName": "com.bluetag.airtouch.glasses"
+      }
+    ]
+  }
+}
