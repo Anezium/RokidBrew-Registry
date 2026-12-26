@@ -3,28 +3,28 @@
   "name": "Rokid AI Assistant",
   "category": "AI",
   "type": "combo",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "summary": "Open-source AI assistant with phone and glasses apps for voice, photo, and AI interaction",
   "description": "Rokid AI Assistant is a voice-controlled assistant for Rokid AR glasses requiring a companion phone app. It supports AI chat, photo capture, and multi-provider AI and speech-to-text services.",
   "phoneRequired": true,
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/zero2005x/RokidAIAssistant/releases/download/v1.1.0/rokid-glasses-v1.1.0.apk",
-      "sha256": "a3f43e1617260322c0fa1da9ed823f127bded017dd57ac40fab64537e2c7c17f",
-      "sizeBytes": 4595477,
+      "url": "https://github.com/zero2005x/RokidAIAssistant/releases/download/v1.2.0/rokid-glasses-v1.2.0.apk",
+      "sha256": "56bb5230a5a05fa507b8fbfea9f7b42f4849744cc749bc3dc844f1ce7b0ce964",
+      "sizeBytes": 4661013,
       "packageName": "com.example.rokidglasses",
-      "versionCode": 5,
-      "versionName": "1.1.0"
+      "versionCode": 6,
+      "versionName": "1.2.0"
     },
     {
       "target": "phone",
-      "url": "https://github.com/zero2005x/RokidAIAssistant/releases/download/v1.1.0/rokid-phone-v1.1.0.apk",
-      "sha256": "fb60852c3cd89e76fd71f84ebeeff5dbf55a160c38f3cabe9b91248bf81f0f8b",
-      "sizeBytes": 10256970,
+      "url": "https://github.com/zero2005x/RokidAIAssistant/releases/download/v1.2.0/rokid-phone-v1.2.0.apk",
+      "sha256": "dff29479a6c1b3f8f9ce2b4a9d5ce231dbc020da7ba791b2f3cb1f682b7f7370",
+      "sizeBytes": 11322771,
       "packageName": "com.example.rokidphone",
-      "versionCode": 5,
-      "versionName": "1.1.0"
+      "versionCode": 6,
+      "versionName": "1.2.0"
     }
   ],
   "author": "zero2005x",
@@ -33,6 +33,22 @@
     "descriptionMarkdown": "## About\nRokid AI Assistant is an AI-powered voice and vision assistant designed for Rokid AR glasses. It uses a companion phone app to handle AI queries and connectivity, providing a wearable interface on the glasses.\n\n## Key Features\n- Voice-to-text transcription and AI chat via glasses\n- Photo capture with AI image analysis from glasses camera\n- Communication between phone and glasses using Rokid CXR SDK\n- Support for multiple AI providers (e.g., Gemini, OpenAI, Anthropic)\n- Support for multiple speech-to-text providers\n- Conversation history persistence with Room database\n- Multi-language support (13 languages)\n\n## Requirements\n- Rokid AR glasses paired with a phone\n- GEMINI_API_KEY (or other AI provider keys) for AI processing\n- Phone app required for AI processing; glasses app provides interface\n\n## Notes\n- Standalone glasses operation without phone is not supported\n- Offline AI inference is not available\n- No video streaming or real-time AR overlays included"
   },
   "releases": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-20T14:10:35Z",
+      "sourceReleaseUrl": "https://github.com/zero2005x/RokidAIAssistant/releases/tag/v1.2.0",
+      "notes": "# Rokid AI Assistant v1.2.0\n\nRelease date: 2026-12-20\n\n## English\n\n### Highlights\n\n- Added optional pre-generation difficulty routing (Fast / Balanced / Quality model slots across providers) via Gemini and OpenAI structured JSON classification, plus experimental TypeSafe Jev and self-hosted Laya backends, with a 3.5 s timeout budget and primary-model fallback.\n- Added local routing metrics recording in Room with automatic 60-day retention and CSV export.\n- Added configurable glasses text display (font size, system/monospace typeface, safe viewport bounds) with a live phone preview backed by glasses-reported `DISPLAY_METRICS`, lossless Compose `TextMeasurer` pagination, and SPP camera capability detection.\n- Prepared dual phone distribution flavors (`github` sideloaded APK with Rokid CXR SDK 1.2.2 for 16 KB page-size devices, and `play` Google Play build over Bluetooth SPP), along with first-launch onboarding, in-app AI content reporting, offline demo mode, and expanded log redaction.\n- Established the Apache-2.0 reference release: removed the legacy `:app` monolith module, added SPDX license headers, `CONTRIBUTING.md` with DCO sign-off, Architecture Decision Records (ADRs 0001–0009), and full English documentation alongside Traditional Chinese translations.\n- Standardized AI/STT provider API contracts, ensured errors are never saved or spoken as answers, upgraded Robolectric 4.17 on SDK 36, and expanded unit test and SonarCloud coverage gates.\n\n### Validation\n\n- 1,722 unit tests pass across the `common` (98), `glasses-app` (199), and `phone-app` (1,425 `github` flavor; 1,393 `play` flavor) modules.\n- Android lint and JaCoCo coverage verification pass with no unbaselined errors.\n- Signed release APKs build and verify successfully for both `phone-app` (`github` flavor) and `glasses-app`.\n\n### Assets\n\n- `rokid-phone-v1.2.0.apk` — modular phone application (`github` flavor, `com.example.rokidphone`).\n- `rokid-glasses-v1.2.0.apk` — Rokid glasses application (`com.example.rokidglasses`).\n- `SHA256SUMS.txt` — checksums for all APK assets.\n\n## 中文（繁體）\n\n### 更新重點\n\n- 新增選用的生成前難度自動選模路由（支援跨服務商設定 Fast／Balanced／Quality 三檔模型），支援以現有 Gemini 與 OpenAI 金鑰進行結構化 JSON 分類（另保留實驗性 TypeSafe Jev 與自架 Laya 後端），具備 3.5 秒逾時上限與主模型自動備援機制。\n- 新增本機選模指標（Routing Metrics）Room 資料庫紀錄，支援 60 天自動保留清理與 CSV 匯出。\n- 新增可自訂眼鏡文字顯示設定（字體大小、系統／等寬字型、安全顯示區域範圍與位置），搭配眼鏡端回報 `DISPLAY_METRICS` 的手機即時預覽、無損 Compose `TextMeasurer` 分頁，以及 SPP 相機能力自動偵測。\n- 建立手機端雙發行風味架構（`github` 側載版包含支援 16 KB 頁面大小的 Rokid CXR SDK 1.2.2；`play` Google Play 版採用純藍牙 SPP 連線），並加入首次啟動導覽提示、App 內 AI 內容回報、離線展示模式與更完整的日誌去識別化。\n- 完成 Apache-2.0 參考架構版本整理：移除舊版整合式 `:app` 模組、補齊 SPDX 授權標頭與 `CONTRIBUTING.md`（DCO 簽署規範）、發布架構決策紀錄（ADR 0001–0009），並提供完整的英文與繁體中文雙語技術文件。\n- 統一各家 AI／STT 服務商 API 契約、確保錯誤訊息絕不被儲存為回答或由 TTS 朗讀、升級 Robolectric 4.17（SDK 36），並大幅擴充單元測試與 SonarCloud 覆蓋率品質門檻。\n\n### 驗證結果\n\n- `common`（98）、`glasses-app`（199）與 `phone-app`（`github` 版 1,425；`play` 版 1,393）模組共 1,722 項單元測試全部通過。\n- Android lint 與 JaCoCo 測試覆蓋率檢查皆通過，無未列入基準的錯誤。\n- `phone-app`（`github` 版）與 `glasses-app` 皆成功建置並通過已簽署 Release APK 驗證。\n\n### 下載檔案\n\n- `rokid-phone-v1.2.0.apk` — 模組化手機端應用程式（`github` 版，`com.example.rokidphone`）。\n- `rokid-glasses-v1.2.0.apk` — Rokid 眼鏡端應用程式（`com.example.rokidglasses`）。\n- `SHA256SUMS.txt` — 所有 APK 的校驗碼。\n\n## Compatibility / 相容性\n\n- Minimum Android version / 最低 Android 版本：Android 9 (API 28)\n- Release signing certificate SHA-256: `7C:A3:A3:F7:BA:C7:48:3C:0D:16:BB:9E:1E:BD:B6:57:F0:94:CE:77:94:83:DD:BC:7F:E3:64:32:46:01:E3:0B`",
+      "changes": [
+        "Added local routing metrics recording in Room with automatic 60-day retention and CSV export.",
+        "1,722 unit tests pass across the common (98), glasses-app (199), and phone-app (1,425 github flavor; 1,393 play flavor) modules.",
+        "Android lint and JaCoCo coverage verification pass with no unbaselined errors.",
+        "Signed release APKs build and verify successfully for both phone-app (github flavor) and glasses-app.",
+        "SHA256SUMS.txt — checksums for all APK assets.",
+        "新增選用的生成前難度自動選模路由（支援跨服務商設定 Fast／Balanced／Quality 三檔模型），支援以現有 Gemini 與 OpenAI 金鑰進行結構化 JSON 分類（另保留實驗性 TypeSafe Jev 與自架 Laya 後端），具備 3.5 秒逾時上限與主模型自動備援機制。",
+        "新增本機選模指標（Routing Metrics）Room 資料庫紀錄，支援 60 天自動保留清理與 CSV 匯出。",
+        "新增可自訂眼鏡文字顯示設定（字體大小、系統／等寬字型、安全顯示區域範圍與位置），搭配眼鏡端回報 DISPLAYMETRICS 的手機即時預覽、無損 Compose TextMeasurer 分頁，以及 SPP 相機能力自動偵測。"
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-08-08T10:16:34Z",
@@ -98,5 +114,5 @@
     "repo": "zero2005x/RokidAIAssistant",
     "path": "README.md"
   },
-  "publishedAt": "2026-08-08T10:16:34Z"
+  "publishedAt": "2026-12-20T14:10:35Z"
 }
