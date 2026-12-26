@@ -3,7 +3,7 @@
   "name": "AI Glasses Manager (formerly Rokid Manager)",
   "category": "Utility",
   "type": "glasses",
-  "version": "2.6.5",
+  "version": "2.6.6",
   "summary": "Camera filters, app installs, and wireless file transfers.",
   "description": "AI Glasses Manager (formerly Rokid Manager) is an independent, on-device utility suite that unlocks advanced hardware controls and stability fixes for your AR glasses. Manage your apps, wirelessly transfer files, and access hidden camera tools directly on your device without needing a phone companion. Developed by Bruce. Includes a 3-day free trial, followed by a $1.99 one-time purchase per device.",
   "author": "Bruce",
@@ -20,16 +20,16 @@
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/download/v2.6.5/AI-Glasses-Manager-2.6.5.apk",
-      "sha256": "2bfc21d1e14797dbcbc4083acf29410ca4cc490b75349f887e4280ae10bb0db9",
-      "sizeBytes": 209474544,
+      "url": "https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/download/v2.6.6/AI-Glasses-Manager-2.6.6.apk",
+      "sha256": "47b2960267d0f090831cb827c7188c4a0244e309a486380b2306876c10a20577",
+      "sizeBytes": 214356672,
       "packageName": "com.bruce.rokidmanager",
-      "versionCode": 21,
-      "versionName": "2.6.5"
+      "versionCode": 23,
+      "versionName": "2.6.6"
     }
   ],
   "iconAsset": "ai-glasses-manager.png",
-  "publishedAt": "2026-11-23T02:14:25Z",
+  "publishedAt": "2026-12-19T13:54:46Z",
   "screenshotAssets": [
     "ai-glasses-manager-home.png",
     "ai-glasses-manager-app-store.png",
@@ -39,6 +39,22 @@
     "descriptionMarkdown": "AI Glasses Manager (formerly Rokid Manager) is an independent, on-device utility suite that unlocks advanced hardware controls and stability fixes for your AR glasses. Manage your apps, wirelessly transfer files, and access hidden camera tools directly on your device without needing a phone companion. Developed by Bruce. Includes a 3-day free trial, followed by a $1.99 one-time purchase per device.\n\n## Features\n\n- Camera filters for photos and videos, plus on-device media viewing\n- Built-in Manager updates after the initial installation\n- On-device App Store with app update detection and download controls\n- File browsing, APK installation in File Explorer, and wireless file transfers with APK uploads through Wi-Fi Drop\n- Separate volume controls and shortcuts to frequently used tools\n\n## Requirements\n\nDesigned for Rokid AI Glasses. No phone companion app is required.\n\nThe current app uses a different Android package from Rokid Manager 1.5 and installs separately. Download official builds and read the release notes on the linked GitHub repository."
   },
   "releases": [
+    {
+      "version": "2.6.6",
+      "date": "2026-12-19T13:54:46Z",
+      "sourceReleaseUrl": "https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/tag/v2.6.6",
+      "notes": "### English\n\n- Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.\n- Added four-way remote control navigation for the Home screen, App Store and RG Board.\n- App Store improvements, including more accurate app icons.\n- Bug fixes and quality-of-life improvements.\n\n### 简体中文\n\n- 新增内置键盘 RG Board，支持中英文离线语音输入和中文拼音输入。\n- 主界面、应用商店和 RG Board 键盘现已支持使用遥控器上下左右导航。\n- 改进应用商店，让应用图标与对应的应用更准确地匹配。\n- 修复问题，优化日常使用体验。\n\n<details>\n<summary>繁體中文</summary>\n\n- 新增內建鍵盤 RG Board，支援中英文離線語音輸入及中文拼音輸入。\n- 現在可以使用遙控器的上下左右鍵，在主畫面、應用程式商店和 RG Board 鍵盤上移動。\n- 改善應用程式商店，讓圖示更準確地對應各個應用程式。\n- 修正問題，改善日常使用體驗。\n\n</details>\n\n<details>\n<summary>粵語</summary>\n\n- 新增內置鍵盤 RG Board，支援中英文離線語音輸入同中文拼音輸入。\n- 而家可以用遙控器嘅上下左右鍵，喺主畫面、應用程式商店同 RG Board 鍵盤上面移動。\n- 改善咗應用程式商店，令圖示同應用程式配對得更準確。\n- 修正問題，令日常操作更順暢。\n\n</details>\n\n<details>\n<summary>한국어</summary>\n\n- 내장 키보드 RG Board가 추가되었습니다. 영어와 중국어 오프라인 음성 입력 및 중국어 병음 입력을 지원합니다.\n- 홈 화면, 앱 스토어, RG Board에서 리모컨의 상하좌우 방향키로 이동할 수 있습니다.\n- 앱 스토어를 개선해 각 앱에 맞는 아이콘이 더 정확하게 표시됩니다.\n- 버그를 수정하고 사용 편의성을 개선했습니다.\n\n</details>\n\n<details>\n<summary>Русский</summary>\n\n- Появилась встроенная клавиатура RG Board с голосовым вводом на английском и китайском без интернета и вводом китайских иероглифов с помощью пиньиня.\n- На главном экране, в магазине приложений и на клавиатуре RG Board теперь можно перемещаться во всех четырёх направлениях с помощью пульта.\n- Улучшили магазин приложений. Теперь значки точнее соответствуют приложениям.\n- Исправили ошибки и сделали приложение удобнее.\n\n</details>\n\n<details>\n<summary>日本語</summary>\n\n- 内蔵キーボード「RG Board」を追加しました。英語と中国語のオフライン音声入力に加え、中国語のピンイン入力にも対応しています。\n- ホーム画面、アプリストア、RG Board でリモコンの上下左右キーを使って移動できるようになりました。\n- アプリストアを改善し、各アプリに対応するアイコンがより正確に表示されるようになりました。\n- 不具合を修正し、使い勝手を改善しました。\n\n</details>\n\n<details>\n<summary>Français</summary>\n\n- Le nouveau clavier intégré RG Board prend en charge la dictée hors ligne en anglais et en chinois, ainsi que la saisie du chinois en pinyin.\n- Les quatre touches directionnelles de la télécommande permettent désormais de naviguer sur l’écran d’accueil, dans la boutique d’applications et sur le clavier RG Board.\n- La boutique d’applications a été améliorée. Les icônes correspondent mieux aux applications affichées.\n- Correction de bugs et amélioration du confort d’utilisation.\n\n</details>\n\n<details>\n<summary>Deutsch</summary>\n\n- Die neue integrierte Tastatur RG Board unterstützt die Offline-Spracheingabe auf Englisch und Chinesisch sowie die chinesische Pinyin-Eingabe.\n- Auf dem Startbildschirm, im App Store und auf der Tastatur RG Board können Sie jetzt mit allen vier Pfeiltasten der Fernbedienung navigieren.\n- Der App Store wurde verbessert und zeigt jetzt zuverlässiger das passende App-Symbol an.\n- Fehler behoben und Bedienung verbessert.\n\n</details>\n\n<details>\n<summary>Español</summary>\n\n- El nuevo teclado integrado RG Board permite dictar sin conexión en inglés y chino, y escribir en chino con pinyin.\n- Ahora puedes usar las cuatro flechas del mando a distancia para moverte por la pantalla de inicio, la tienda de aplicaciones y el teclado RG Board.\n- Mejoramos la tienda de aplicaciones para que los iconos se correspondan mejor con cada aplicación.\n- Se han corregido errores y se ha mejorado la experiencia de uso.\n\n</details>\n\n<details>\n<summary>العربية</summary>\n\n- أضفنا لوحة المفاتيح المدمجة RG Board التي تدعم الإملاء الصوتي بالإنجليزية والصينية دون اتصال بالإنترنت، والكتابة بالصينية باستخدام نظام بينيين.\n- يمكنك الآن استخدام أزرار الاتجاهات الأربعة في جهاز التحكم عن بُعد للتنقل في الشاشة الرئيسية ومتجر التطبيقات ولوحة مفاتيح RG Board.\n- حسّنا متجر التطبيقات لتظهر الأيقونة الصحيحة لكل تطبيق بدقة أكبر.\n- أصلحنا بعض الأخطاء وحسّنا سهولة الاستخدام.\n\n</details>",
+      "changes": [
+        "Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.",
+        "Added four-way remote control navigation for the Home screen, App Store and RG Board.",
+        "App Store improvements, including more accurate app icons.",
+        "Bug fixes and quality-of-life improvements.",
+        "新增内置键盘 RG Board，支持中英文离线语音输入和中文拼音输入。",
+        "主界面、应用商店和 RG Board 键盘现已支持使用遥控器上下左右导航。",
+        "改进应用商店，让应用图标与对应的应用更准确地匹配。",
+        "修复问题，优化日常使用体验。"
+      ]
+    },
     {
       "version": "2.6.5",
       "date": "2026-11-23T02:14:25Z",
