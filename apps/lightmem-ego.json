@@ -8,12 +8,12 @@
   "description": "LightMem-Ego captures camera frames and microphone audio on Rokid AI Glasses, uploads them to a connected backend, and displays answers with timestamped visual and transcript evidence on the HUD. A phone is not required, but a reachable LightMem-Ego backend and internet connection are. IMPORTANT: the published APK points to the authors' hosted demo server by default, so captured camera and microphone data is sent there. Using your own backend requires rebuilding the app with a different API_BASE_URL in LightMemEgoConfig.kt. Do not start capture with sensitive content unless you accept that destination.",
   "screenshotAssets": ["lightmem-ego.png", "lightmem-ego-session.png"],
   "author": "zjunlp",
-  "sourceUrl": "https://github.com/zjunlp/LightMem-Ego",
+  "sourceUrl": "https://github.com/zjunlp/LightMem-Omni",
   "phoneRequired": false,
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/zjunlp/LightMem-Ego/releases/download/v1.0.0/app-release.apk",
+      "url": "https://github.com/zjunlp/LightMem-Omni/releases/download/v1.0.0/app-release.apk",
       "sha256": "2b43014e15f6f1c25b6e7f2438700b5d55eee2014633a24d918aa238b0b49264",
       "sizeBytes": 21346487,
       "packageName": "cn.zjukg.lightmem.glass",
@@ -25,14 +25,14 @@
     {
       "version": "1.0.0",
       "date": "2026-07-14T16:31:18Z",
-      "sourceReleaseUrl": "https://github.com/zjunlp/LightMem-Ego/releases/tag/v1.0.0",
+      "sourceReleaseUrl": "https://github.com/zjunlp/LightMem-Omni/releases/tag/v1.0.0",
       "notes": null,
       "changes": []
     }
   ],
   "listingSource": {
     "type": "githubReadme",
-    "repo": "zjunlp/LightMem-Ego",
+    "repo": "zjunlp/LightMem-Omni",
     "path": "README.md"
   },
   "listing": {
@@ -40,7 +40,7 @@
   },
   "update": {
     "source": "githubReleaseAssets",
-    "repo": "zjunlp/LightMem-Ego",
+    "repo": "zjunlp/LightMem-Omni",
     "release": "latest",
     "assets": [
       {
