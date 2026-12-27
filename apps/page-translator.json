@@ -1,0 +1,52 @@
+{
+  "id": "page-translator",
+  "name": "Page Translator",
+  "category": "Translation",
+  "type": "glasses",
+  "version": "0.5.0",
+  "summary": "Translates a page of a paper book on the glasses, offline.",
+  "description": "Frame a page of a paper book, tap, and read the translation on the lens. Runs on the glasses: no phone app, account or fee, and offline after a one-time language download. Swipe scrolls; the original can be shown beside the translation. Early prototype, tested mostly with French. Does not read Cyrillic, Arabic or Greek.",
+  "author": "sagar-aps",
+  "sourceUrl": "https://github.com/sagar-aps/rokid-page-translator",
+  "phoneRequired": false,
+  "artifacts": [
+    {
+      "target": "glasses",
+      "url": "https://github.com/sagar-aps/rokid-page-translator/releases/download/v0.5.0/PageTranslator-0.5.0.apk",
+      "sha256": "5a9a5da5e827f479f19de0d94449998cece00655ae42d7a45ae89d1a2ae86d43",
+      "sizeBytes": 20972899,
+      "packageName": "com.sagar.pagetranslator",
+      "versionCode": 7,
+      "versionName": "0.5.0"
+    }
+  ],
+  "iconAsset": "page-translator.png",
+  "listing": {
+    "descriptionMarkdown": "Read paper books in another language without putting them down. Frame a page, tap the touchpad, and the translation appears on the lens.\n\n## What it does\n- Reads and translates on the glasses: no phone app, account or fee\n- Works offline once a language is downloaded (about 40 MB, needs Wi-Fi once)\n- Tries to read only the page in front of you, not the facing page\n- Can show the original and the translation side by side\n\n## Controls\n- **Tap:** take the photo, then aim at the next page\n- **Swipe:** zoom while aiming, scroll while reading\n- **Double tap:** back to the menu; twice there, leave the app\n\n## Good to know\nEarly prototype, tested mostly with French to English. Good light and holding the book 20 to 25 cm from the glasses matter most. It reads Latin-script, Chinese, Japanese, Korean, Hindi and Marathi books, but not Cyrillic, Arabic or Greek.\n\n## Permissions\nThe camera photographs the page. The network is used to download languages; Google's ML Kit may also send Google usage and diagnostic data. Photos are kept only if you turn on \"Save photos\"."
+  },
+  "releases": [
+    {
+      "version": "0.5.0",
+      "date": "2026-12-27",
+      "sourceReleaseUrl": "https://github.com/sagar-aps/rokid-page-translator/releases/tag/v0.5.0",
+      "notes": "First public release."
+    }
+  ],
+  "update": {
+    "source": "githubReleaseAssets",
+    "repo": "sagar-aps/rokid-page-translator",
+    "release": "latest",
+    "assets": [
+      {
+        "target": "glasses",
+        "match": "^PageTranslator-(?<version>\\d+(?:\\.\\d+)*)\\.apk$"
+      }
+    ]
+  },
+  "screenshotAssets": [
+    "page-translator-translation.png",
+    "page-translator-side-by-side.png",
+    "page-translator-aim.png",
+    "page-translator-menu.png"
+  ]
+}
