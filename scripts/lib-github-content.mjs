@@ -300,3 +300,11 @@ export function githubRepoUrl(repo) {
 export function rawGithubUrl(repo, ref, filePath) {
   return `https://raw.githubusercontent.com/${repo}/${encodeURIComponent(ref)}/${filePath}`;
 }
+
+export function versionFromName(value) {
+  if (!value) return null;
+  // Drop the extension and build type so "App-v6.4-release.apk" is 6.4.
+  const name = value.replace(/(?:[-_.](?:release|debug|signed|unsigned))*\.apk$/i, "");
+  const match = name.match(/(?:^|[_\-.])v?(\d+(?:\.\d+){0,3}(?:[-+][0-9A-Za-z.-]+)?)(?=[_\-.]|$)/i);
+  return match?.[1] || null;
+}

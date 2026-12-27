@@ -3,7 +3,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
-import { bulletChanges, cleanMarkdown, fetchWithRetry } from "./lib-github-content.mjs";
+import { bulletChanges, cleanMarkdown, fetchWithRetry, versionFromName } from "./lib-github-content.mjs";
+import { validateChanges } from "./validate-maintenance-update.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const appsDir = path.join(root, "apps");
@@ -169,12 +170,6 @@ function isPrereleaseLikeTag(tag) {
 
 function tagVersion(tag) {
   return tag.replace(/^v/i, "");
-}
-
-function versionFromName(value) {
-  if (!value) return null;
-  const match = value.match(/(?:^|[_\-.])v?(\d+(?:\.\d+){0,3}(?:[-+][0-9A-Za-z.-]+)?)(?=[_\-.]|$)/i);
-  return match?.[1] || null;
 }
 
 function normalizeVersion(value) {
@@ -718,7 +713,8 @@ function warn(message) {
 }
 
 for (const file of appFiles) {
-  const app = readJson(file);
+  const original = fs.readFileSync(file, "utf8");
+  const app = JSON.parse(original);
   if (appFilters.size > 0 && !appFilters.has(app.id)) continue;
 
   let changed = false;
@@ -750,6 +746,21 @@ for (const file of appFiles) {
       }
     } catch (error) {
       const message = `${app.id}:${artifact.target} ${error.message}`;
+      errors.push(message);
+      log(`error  ${message}`);
+    }
+  }
+
+  // Auto-merge validates the whole pull request at once, so an update it would
+  // reject (renamed repository, changed package...) must be held here instead.
+  if (changed) {
+    try {
+      validateChanges([{
+        filename: `apps/${path.basename(file)}`, status: "M", before: original, after: JSON.stringify(app),
+        beforeMode: "100644", afterMode: "100644",
+      }]);
+    } catch (error) {
+      const message = `${app.id} needs manual review: ${error.message.split("\n")[0]}`;
       errors.push(message);
       log(`error  ${message}`);
     }
