@@ -20,6 +20,8 @@ jobs:
     outputs:
       pr_number: ${{ steps.pr.outputs.number }}
       head_sha: ${{ steps.pr.outputs.head_sha }}
+      errors: ${{ steps.problems.outputs.errors }}
+      warnings: ${{ steps.problems.outputs.warnings }}
     permissions:
       contents: write
       pull-requests: write
@@ -124,17 +126,29 @@ jobs:
           echo "number=$number" >> "$GITHUB_OUTPUT"
           echo "head_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-      - name: Fail on update-check errors or warnings
-        if: ${{ always() }}
+      - name: Count update-check errors and warnings
+        id: problems
         run: |
           report=".tmp/update-report.md"
-          [ -f "$report" ] || exit 0
-          errors="$(sed -n 's/^Errors: //p' "$report" | head -n 1)"
-          warnings="$(sed -n 's/^Warnings: //p' "$report" | head -n 1)"
-          if [ "${errors:-0}" -gt 0 ] || [ "${warnings:-0}" -gt 0 ]; then
-            echo "::error::check-updates reported ${errors:-0} error(s) and ${warnings:-0} warning(s); see the update report in the log above."
-            exit 1
-          fi
+          cat "$report" >> "$GITHUB_STEP_SUMMARY"
+          echo "errors=$(sed -n 's/^Errors: //p' "$report" | head -n 1)" >> "$GITHUB_OUTPUT"
+          echo "warnings=$(sed -n 's/^Warnings: //p' "$report" | head -n 1)" >> "$GITHUB_OUTPUT"
+
+  # Separate from maintain so that one broken upstream still fails the run
+  # without blocking the verified updates of every other app.
+  report-problems:
+    needs: maintain
+    if: ${{ needs.maintain.outputs.errors != '0' || needs.maintain.outputs.warnings != '0' }}
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Fail on update-check errors or warnings
+        env:
+          ERRORS: ${{ needs.maintain.outputs.errors }}
+          WARNINGS: ${{ needs.maintain.outputs.warnings }}
+        run: |
+          echo "::error::check-updates reported ${ERRORS} error(s) and ${WARNINGS} warning(s); see the maintain job summary. The affected apps were kept on their current release."
+          exit 1
 
   auto-merge:
     needs: maintain

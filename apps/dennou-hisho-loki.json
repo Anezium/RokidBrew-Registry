@@ -3,7 +3,7 @@
   "name": "Dennou Hisho Loki",
   "category": "AI",
   "type": "combo",
-  "version": "0.9.4-alpha",
+  "version": "0.9.785",
   "summary": "Experimental AI assistant for Rokid glasses with Bluetooth keyboard, voice, smartphone, Gemini, calendar, mail, and health integration",
   "description": "Dennou Hisho Loki is an experimental AI assistant app suite for Rokid glasses, controlled via Bluetooth keyboard, voice, and smartphone. It integrates Gemini API responses, calendar, mail notifications, step count, and weather info. Requires a compatible Rokid device, Android phone, and Gemini API key.",
   "author": "tenru-do",
@@ -12,24 +12,34 @@
   "artifacts": [
     {
       "target": "glasses",
-      "url": "https://github.com/tenru-do/dennou-hisho-loki/releases/download/v0.9.4-alpha/DennouHishoLoki-glass-v0.9.4-alpha.apk",
-      "sha256": "4e075c09bbc64f29e2759f7b1a1e54ac695584e823b83b1a131bfc697ba5da1a",
-      "sizeBytes": 1253931,
+      "url": "https://github.com/tenru-do/dennou-hisho-loki/releases/download/glass-v785/loki-glass-v785-release.apk",
+      "sha256": "5490b07876d41d1c911defce56ae8cf2e5eb9163f4ba4ec50cac2b94b50bc8d0",
+      "sizeBytes": 277187313,
       "packageName": "com.example.rokidkeyboardbridge",
-      "versionCode": 182,
-      "versionName": "0.9.4-alpha"
+      "versionCode": 785,
+      "versionName": "0.9.785-voice-temple-selection"
     },
     {
       "target": "phone",
-      "url": "https://github.com/tenru-do/dennou-hisho-loki/releases/download/v0.9.4-alpha/DennouHishoLoki-phone-v0.9.4-alpha.apk",
-      "sha256": "8e02adee9e400b9d1d74efdd631cf32ca347f59a336d4075539472a9a60e1c29",
-      "sizeBytes": 1122790,
+      "url": "https://github.com/tenru-do/dennou-hisho-loki/releases/download/glass-v785/loki-phone-v333-release.apk",
+      "sha256": "68c8eb56dafce95eb17dc0762b6aa086ee2296ddcb5d0bea11cace5c21ea839b",
+      "sizeBytes": 53424922,
       "packageName": "com.example.rokidgeminisecretary",
-      "versionCode": 50,
-      "versionName": "0.9.4-alpha"
+      "versionCode": 333,
+      "versionName": "0.9.333-voice-navigation-review"
     }
   ],
   "releases": [
+    {
+      "version": "0.9.785",
+      "date": "2026-12-16T09:35:11Z",
+      "sourceReleaseUrl": "https://github.com/tenru-do/dennou-hisho-loki/releases/tag/glass-v785",
+      "notes": "- Voice navigation suggestions and start confirmation can be selected from the glasses temple\n- Glasses v785 and phone v333",
+      "changes": [
+        "Voice navigation suggestions and start confirmation can be selected from the glasses temple",
+        "Glasses v785 and phone v333"
+      ]
+    },
     {
       "version": "0.9.4-alpha",
       "date": "2026-07-26T01:57:24Z",
@@ -55,15 +65,15 @@
   "update": {
     "source": "githubReleaseAssets",
     "repo": "tenru-do/dennou-hisho-loki",
-    "release": "v0.9.4-alpha",
+    "release": "glass-v785",
     "assets": [
       {
         "target": "glasses",
-        "match": "^DennouHishoLoki-glass-v?(?<version>\\d+(?:[._-]\\d+){0,4}(?:[-+][0-9A-Za-z.-]+)?)\\.apk$"
+        "match": "^loki-glass-v(?<version>\\d+)-release\\.apk$"
       },
       {
         "target": "phone",
-        "match": "^DennouHishoLoki-phone-v?(?<version>\\d+(?:[._-]\\d+){0,4}(?:[-+][0-9A-Za-z.-]+)?)\\.apk$"
+        "match": "^loki-phone-v(?<version>\\d+)-release\\.apk$"
       }
     ]
   },

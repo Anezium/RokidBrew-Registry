@@ -722,6 +722,8 @@ for (const file of appFiles) {
   if (appFilters.size > 0 && !appFilters.has(app.id)) continue;
 
   let changed = false;
+  const problemsBefore = errors.length + warnings.length;
+  const appUpdates = [];
   for (const artifact of app.artifacts || []) {
     try {
       const updateConfig = mergedUpdateConfig(app, artifact);
@@ -738,7 +740,7 @@ for (const file of appFiles) {
 
       if (candidate) {
         reason = shouldUpdate(app, artifact, candidate);
-        updates.push(summarizeChange(app, artifact, candidate, reason));
+        appUpdates.push(summarizeChange(app, artifact, candidate, reason));
         if (!dryRun) {
           applyCandidate(app, artifact, candidate);
           changed = changed || JSON.stringify(app) !== before;
@@ -753,6 +755,14 @@ for (const file of appFiles) {
     }
   }
 
+  // Never publish half of a phone/glasses pair: keep an app with any problem on
+  // its current release while the other apps update normally.
+  if (errors.length + warnings.length > problemsBefore) {
+    for (const update of appUpdates) log(`hold   ${update.id}:${update.target} not updated because of the problem above`);
+    skipped += appUpdates.length;
+    continue;
+  }
+  updates.push(...appUpdates);
   if (changed) writeJson(file, app);
 }
 
