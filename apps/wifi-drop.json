@@ -1,0 +1,26 @@
+{
+  "id": "wifi-drop",
+  "name": "WiFi Drop",
+  "category": "Utility",
+  "type": "glasses",
+  "version": "1.0.1",
+  "summary": "Receive files from a browser on the same local Wi-Fi network.",
+  "description": "Open the address shown on Rokid Glasses in a browser and enter the six-digit transfer PIN. Use a trusted network; the local transfer uses HTTP. After the trial a licence is needed to start a new receiving session; transfers already underway and saved files remain accessible. 7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. https://fenixfire8.gumroad.com/l/nvhpaa",
+  "author": "Jaime",
+  "sourceUrl": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/tag/rokid-utilities-2026-12-13",
+  "phoneRequired": false,
+  "artifacts": [
+    {
+      "target": "glasses",
+      "url": "https://github.com/fenixfirereloaded/rokid-utilities-downloads/releases/download/rokid-utilities-2026-12-13/wifi-drop-rokid-1.0.1.apk",
+      "sha256": "71cce4aca41dff41d3389d7a7c3c9fea3ad306cd13eec9b3b338ca198a84f52c",
+      "sizeBytes": 2217547,
+      "packageName": "org.vfrhud.wifidrop",
+      "versionCode": 2,
+      "versionName": "1.0.1"
+    }
+  ],
+  "listing": {
+    "descriptionMarkdown": "## What it does\nOpen the address shown on Rokid Glasses in a browser and enter the six-digit transfer PIN. Use a trusted network; the local transfer uses HTTP. After the trial a licence is needed to start a new receiving session; transfers already underway and saved files remain accessible.\n\n## Free trial and licence\n7 days free from first online activation, then an optional one-time US$2 licence; no automatic charge or ChatGPT account. [Licence and setup](https://fenixfire8.gumroad.com/l/nvhpaa)."
+  }
+}
