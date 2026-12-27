@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T09:39:09.725Z",
+  "generatedAt": "2026-12-27T13:39:33.984Z",
   "brewVersion": "0.2.2",
   "brewVersionCode": 12,
   "brewApkUrl": "https://github.com/Anezium/RokidBrew/releases/download/v0.2.2/RokidBrew-phone-v0.2.2-debug.apk",
@@ -3095,14 +3095,14 @@
         "descriptionMarkdown": "## What it does\n- Find and pair Bluetooth devices from the glasses; test the three buttons without changing calibration. Check Accessibility status and its local restart history.\n- Control VFR Glass HUD zoom and visibility; reverse zoom independently of the carousel.\n- Move through Rokid menus and supported apps; calibrate the three buttons and adjust double-click behavior.\n- Skip tracks and pause music in Black Visor mode. Double-click the center to return to the Assistant. Black Visor keeps Android active; waking from system sleep is not guaranteed.\n\nRequires a compatible three-button LRG01 / Ring01 in Music mode and Android Accessibility. Does not support the gesture-based R08. The new features were tested in an Android emulator, not on physical glasses.\n\n## Button timing\nFor a double-click, leave a small pause between presses. Three quick center presses change the ring mode; no deliberate pause is needed.\n\n## Free trial and licence\n7 days free from first online activation, followed by an optional one-time US$2 licence. No automatic charge or ChatGPT account. Existing commercial licences still apply. [Licence and setup](https://fenixfire8.gumroad.com/l/ukeaqm)."
       },
       "screenshotAssets": [
-        "ring01-bridge-app-1.5.3.png",
-        "ring01-bridge-button-guide.png"
+        "ring01-bridge-setup-en-guide.png",
+        "ring01-bridge-button-guide-en.png"
       ],
       "iconAsset": "ring01-bridge.png",
       "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/ring01-bridge.png",
       "screenshotUrls": [
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-app-1.5.3.png",
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-button-guide.png"
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-setup-en-guide.png",
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/ring01-bridge-button-guide-en.png"
       ]
     },
     {
@@ -5048,7 +5048,7 @@
       "author": "Jaime",
       "sourceUrl": "https://github.com/fenixfirereloaded/vfr-glass-hud-downloads",
       "screenshotAssets": [
-        "vfr-glass-hud-ring01-patilla.png"
+        "vfr-glass-hud-ring01-controls-en.png"
       ],
       "listing": {
         "descriptionMarkdown": "## About\nSpain is included. Download general-coverage maps for other countries and regions on the phone and send them to the glasses for offline use. Detail varies by region. A supplementary visual aid for VFR, not a substitute for aeronautical charts, instruments, or flight procedures.\n\n## Requirements\nInstall both APKs. Requires Android 12+, Hi Rokid, and Rokid Glasses with the green display. Update the existing commercial APKs without uninstalling.\n\n## Free trial and license\nThe 7-day free trial starts at first activation in the Android app. Continued use requires a one-time US$2 Gumroad purchase, with no subscription or automatic charge.\n\n[Purchase and setup](https://fenixfire8.gumroad.com/l/phmyxd) · [Map catalog and attributions](https://vfr-glass-hud-mapas.fenixfirereloaded.chatgpt.site/)\n\n## Controls\nUse a compatible three-button Ring01 in Music mode with the separate Ring01 Bridge app for zoom and HUD visibility. Click the glasses temple button to rotate North Up, Track Up and Look/IMU. The image shows the actual glasses app in an Android emulator with simulated data."
@@ -5070,7 +5070,7 @@
       "iconAsset": "vfr-glass-hud.png",
       "iconUrl": "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/icons/vfr-glass-hud.png",
       "screenshotUrls": [
-        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/vfr-glass-hud-ring01-patilla.png"
+        "https://raw.githubusercontent.com/Anezium/RokidBrew-Registry/main/assets/screenshots/vfr-glass-hud-ring01-controls-en.png"
       ]
     },
     {
