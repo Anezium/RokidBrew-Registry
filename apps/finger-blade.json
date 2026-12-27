@@ -1,0 +1,37 @@
+{
+  "id": "finger-blade",
+  "name": "Finger Blade",
+  "category": "Games",
+  "type": "glasses",
+  "version": "1.1",
+  "summary": "Fruit-slicing game played with your bare fingertip, tracked by the glasses' camera",
+  "description": "A fruit-slicing game for Rokid Glasses played with your bare hand. The glasses' camera follows your index fingertip, which becomes a blade: swipe through the fruit tossed up from below, avoid the spiked mines. Hand tracking (MediaPipe) and the solid 3D fruit all run on the glasses, with no phone app and no network. The blade has momentum, so it coasts through short tracking dropouts. Needs the camera permission on first launch. Tested on Rokid Glasses with the green display. Open source, MIT.",
+  "author": "ivanling92",
+  "sourceUrl": "https://github.com/ivanling92/rokid-finger-blade",
+  "phoneRequired": false,
+  "artifacts": [
+    {
+      "target": "glasses",
+      "url": "https://github.com/ivanling92/rokid-finger-blade/releases/download/v1.1/FingerBlade.apk",
+      "sha256": "27f8f3340c82ee87989bd7ecbb1ba2bc291749d73a124e17eeccd81773523426",
+      "sizeBytes": 23611708,
+      "packageName": "com.ivan.rokidslice",
+      "versionCode": 2,
+      "versionName": "1.1"
+    }
+  ],
+  "releases": [
+    {
+      "version": "1.1",
+      "date": "2026-12-06T00:00:00Z",
+      "sourceReleaseUrl": "https://github.com/ivanling92/rokid-finger-blade/releases/tag/v1.1",
+      "notes": "First public release: fingertip tracking on the glasses, a momentum-based blade, and solid shaded 3D fruit that are cut into real halves."
+    }
+  ],
+  "listing": {
+    "descriptionMarkdown": "## Finger Blade\nA fruit-slicing game played with your bare hand. The glasses' camera follows your index fingertip, which becomes a blade.\n\n- Swipe your fingertip through the fruit to cut it. A slow or resting finger does not cut.\n- Three lives: you lose one when a fruit falls away uncut, or when you cut a spiked mine.\n- Several fruit in one stroke score extra.\n\n**Controls:** tap the temple (or cut the hanging fruit) to start, swipe forward on the temple to line the blade up with your real finger, double tap to exit.\n\n**Camera permission:** the app asks for the camera on first launch. Answer the system prompt from the temple, or grant it over adb with `adb shell pm grant com.ivan.rokidslice android.permission.CAMERA`.\n\nEverything runs on the glasses: MediaPipe hand tracking and the 3D rendering. No phone app, no network."
+  },
+  "screenshotAssets": [
+    "finger-blade.png"
+  ]
+}
